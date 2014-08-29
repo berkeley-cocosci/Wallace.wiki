@@ -27,6 +27,10 @@ Node-92792f-base
 * `indegree` -- the indegree of this node (how many incoming edges it has)
 * `incoming_vectors` -- the incoming edges to this node
 * `outgoing_vectors` -- the outgoing edges from this node
+* `successors` -- nodes that are connected to this node by an outgoing edge
+* `predecessors` -- nodes that are connected to this node by an incoming edge
+* `incoming_transmissions` -- all transmissions to this node
+* `outgoing_transmissions` -- all transmissions from this node
 
 ### Functions
 
@@ -55,6 +59,7 @@ Vector-1d04da-052a13
 * `origin` -- the origin node
 * `destination_uuid` -- the UUID of the destination node
 * `destination` -- the destination node
+* `transmissions` -- all transmissions that have occurred along this vector
 
 ## Meme
 
@@ -107,3 +112,4 @@ Transmission-8c4a33
 * `destination_uuid` -- the UUID of the transmission's destination node
 * `destination` -- the transmission's destination node
 * `transmit_time` -- the time the transmission occurred. Set automatically upon creation.
+* `vector` -- the vector that this transmission occurred along
