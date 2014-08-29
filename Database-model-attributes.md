@@ -1,7 +1,7 @@
-* [Node](#Node)
-* [Vector](#Vector)
-* [Meme](#Meme)
-* [Transmission](#Transmission)
+* [Node](#node)
+* [Vector](#vector)
+* [Meme](#meme)
+* [Transmission](#transmission)
 
 ## Node
 
