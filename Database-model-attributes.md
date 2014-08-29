@@ -86,6 +86,7 @@ Meme-f8c9be-base
 ```python
 >>> node1 = models.Node()
 >>> node2 = models.Node()
+>>> node1.connect_to(node2)
 >>> meme = models.Meme(origin=node1)
 >>> session.add_all([node1, node2, meme])
 >>> session.commit()
