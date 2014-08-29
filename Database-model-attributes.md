@@ -76,6 +76,26 @@ Meme-f8c9be-base
 
 ## Transmission
 
+```python
+>>> node1 = models.Node()
+>>> node2 = models.Node()
+>>> meme = models.Meme(origin=node1)
+>>> session.add_all([node1, node2, meme])
+>>> session.commit()
+>>> transmission = models.Transmission(meme=meme, destination=node2)
+>>> session.add(transmission)
+>>> session.commit()
+>>> transmission
+Transmission-8c4a33
+```
+
 ### Attributes
 
-### Functions
+* `uuid` -- the unique identifier of this transmission event. Automatically generated upon creation.
+* `meme_uuid` -- the UUID of the meme that was transmitted
+* `meme` -- the meme that was transmitted
+* `origin_uuid` -- the UUID of the node the transmission originated from
+* `origin` -- the node that the transmission originated from
+* `destination_uuid` -- the UUID of the transmission's destination node
+* `destination` -- the transmission's destination node
+* `transmit_time` -- the time the transmission occurred. Set automatically upon creation.
