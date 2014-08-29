@@ -32,6 +32,16 @@ Node-92792f-base
 
 ## Vector
 
+```python
+>>> node1 = models.Node()
+>>> node2 = models.Node()
+>>> vector = models.Vector(origin=node1, destination=node2)
+>>> session.add_all([node1, node2, vector])
+>>> session.commit()
+>>> vector
+Vector-1d04da-052a13
+```
+
 ### Attributes
 
 * `origin_uuid` -- the UUID of the origin node
@@ -39,13 +49,30 @@ Node-92792f-base
 * `destination_uuid` -- the UUID of the destination node
 * `destination` -- the destination node
 
-### Functions
-
 ## Meme
+
+```python
+>>> node = models.Node()
+>>> meme = models.Meme(origin=node, contents="these are my contents")
+>>> session.add_all([node, meme])
+>>> session.commit()
+>>> meme
+Meme-f8c9be-base
+```
 
 ### Attributes
 
+* `uuid` -- the unique identifier for this meme. Automatically generated upon creation.
+* `type` -- the type of the meme, which allows custom models to inherit from `Meme`. By default, the value is `'base'`.
+* `origin_uuid` -- the UUID of the node that created the meme
+* `origin` -- the node that created the meme
+* `creation_time` -- the time the node was created. Set automatically upon creation.
+* `contents` -- the actual contents of the meme.
+* `transmissions` -- the individual transmission events for this meme
+
 ### Functions
+
+* `copy_to(other_node)` -- creates a copy of the meme with a different node as the origin
 
 ## Transmission
 
