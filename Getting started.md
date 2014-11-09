@@ -1,4 +1,3 @@
-# Getting started
 1. Install Wallace and its dependencies using pip (`pip install wallace`).
 2. Install the [Heroku toolbelt](https://toolbelt.heroku.com/).
 3. Sign up for accounts with the following services, which will make it possible for you to deploy Wallace experiments on the web: [psiTurk](https://psiturk.org/register), [Amazon Web Services](http://aws.amazon.com/), [Amazon Mechanical Turk](https://requester.mturk.com/) and [Heroku](https://www.heroku.com/).
