@@ -19,27 +19,6 @@ If you would like to develop Wallace go to [Developing Wallace](https://github.c
     ```
 
 3. Install Wallace and its dependencies using pip (`pip install wallace`). Or, if you want to develop with Wallace, follow the instructions below (in the section [Developing Wallace](https://github.com/suchow/Wallace/wiki/Getting-started#developing-wallace)).
-5. Sign up for accounts with the following services, which will make it possible for you to deploy Wallace experiments on the web: [psiTurk](https://psiturk.org/register), [Amazon Web Services](http://aws.amazon.com/), and [Amazon Mechanical Turk](https://requester.mturk.com/).
-6. Place your psiTurk and Amazon Web Services credentials in `~/.psiturkconfig` (you may need to create this file; it should live in your home directory). The file should look like this:
-
-    ```
-    $ cat ~/.psiturkconfig
-    [AWS Access]
-    aws_access_key_id = YOUR_AWS_ACCESS_KEY_ID
-    aws_secret_access_key = YOUR_AWS_SECRET_ACCESS_KEY
-
-    [psiTurk Access]
-    psiturk_access_key_id = YOUR_PSITURK_ACCESS_KEY_ID
-    psiturk_secret_access_id = YOUR_PSITURK_SECRET_ACCESS_ID
-    ```
-
-4. Sign up for [Heroku](https://www.heroku.com/), and install the [Heroku toolbelt](https://toolbelt.heroku.com/). Then log in from the command line:
-
-    ```
-    heroku login
-    ```
-
-    You won't need to interact with Heroku directly from here on out -- the Wallace command line tool handles all of that for you.
 
 ## Testing Wallace
 1. Change directory to the `bartlett1932` demo.
