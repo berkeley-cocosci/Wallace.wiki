@@ -1,36 +1,34 @@
-If you just want to run experiments on Wallace go to [Running Wallace][]. If you would like to develop Wallace go to [Developing Wallace][]
-
 # Running Wallace
 
 1. You will need to have Python 2.7 installed. You can check what version of Python you have by running:
 
-```
-python --version
-```
+    ```
+    python --version
+    ```
 
-If you do not have Python 2.7 installed, you can install it from the [Python website](https://www.python.org/downloads/).
+    If you do not have Python 2.7 installed, you can install it from the [Python website (https://www.python.org/downloads/).
 
 2. Install Postgres from [postgresapp.com](http://postgresapp.com). You will need to adjust your path by running the following command:
 
-```
-export PATH="/Applications/Postgres.app/Contents/Versions/9.3/bin:$PATH"
-```
+    ```
+    export PATH="/Applications/Postgres.app/Contents/Versions/9.3/bin:$PATH"
+    ```
 
 3. Install Wallace and its dependencies using pip (`pip install wallace`). Or, if you want to develop with Wallace, follow the instructions below (in the section `Developing Wallace`).
 4. Install the [Heroku toolbelt](https://toolbelt.heroku.com/).
 5. Sign up for accounts with the following services, which will make it possible for you to deploy Wallace experiments on the web: [psiTurk](https://psiturk.org/register), [Amazon Web Services](http://aws.amazon.com/), [Amazon Mechanical Turk](https://requester.mturk.com/) and [Heroku](https://www.heroku.com/).
 6. Place your psiTurk and Amazon Web Services credentials in `~/.psiturkconfig`. The file should look like this:
 
-```
-$ cat ~/.psiturkconfig
-[AWS Access]
-aws_access_key_id = YOUR_AWS_ACCESS_KEY_ID
-aws_secret_access_key = YOUR_AWS_SECRET_ACCESS_KEY
+    ```
+   $ cat ~/.psiturkconfig
+    [AWS Access]
+    aws_access_key_id = YOUR_AWS_ACCESS_KEY_ID
+    aws_secret_access_key = YOUR_AWS_SECRET_ACCESS_KEY
 
-[psiTurk Access]
-psiturk_access_key_id = YOUR_PSITURK_ACCESS_KEY_ID
-psiturk_secret_access_id = YOUR_PSITURK_SECRET_ACCESS_ID
-```
+    [psiTurk Access]
+    psiturk_access_key_id = YOUR_PSITURK_ACCESS_KEY_ID
+    psiturk_secret_access_id = YOUR_PSITURK_SECRET_ACCESS_ID
+    ```
 
 7. Create a new Wallace experiment. Look through the existing experiments in the `/examples` folder, select one, and then create it, e.g. `wallace create --experiment bartlett1932`.
 8. `cd` into the newly-created experiment directory.
