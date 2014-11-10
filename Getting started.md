@@ -1,3 +1,13 @@
+# Running Wallace
+
+1. You will need to have Python 2.7 installed. You can check what version of Python you have by running:
+
+```
+python --version
+```
+
+If you do not have Python 2.7 installed, you can install it from the [Python website](https://www.python.org/downloads/).
+
 1. Install Wallace and its dependencies using pip (`pip install wallace`).
 2. Install the [Heroku toolbelt](https://toolbelt.heroku.com/).
 3. Sign up for accounts with the following services, which will make it possible for you to deploy Wallace experiments on the web: [psiTurk](https://psiturk.org/register), [Amazon Web Services](http://aws.amazon.com/), [Amazon Mechanical Turk](https://requester.mturk.com/) and [Heroku](https://www.heroku.com/).
@@ -6,4 +16,18 @@
 6. `cd` into the newly-created experiment directory.
 7. Deploy your app for debugging `wallace debug`.
 
+# Developing Wallace
 
+If you would like to develop Wallace, you will need to install the following dependencies:
+
+```
+pip install virtualenv
+```
+
+Now, clone the git repository:
+
+```
+git clone https://github.com/suchow/Wallace
+```
+
+This will create a directory called `Wallace` in your current directory. Change into that directory, then set up a virtual environment:
