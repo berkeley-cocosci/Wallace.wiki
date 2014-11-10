@@ -36,10 +36,17 @@ source $(which virtualenvwrapper.sh)
 workon wallace
 ```
 
+(To stop working on the virtual environment, just run `deactivate`).
+
 Now, clone the git repository:
 
 ```
 git clone https://github.com/suchow/Wallace
 ```
 
-This will create a directory called `Wallace` in your current directory.
+This will create a directory called `Wallace` in your current directory. Change into the directory and then run `setup.py`:
+
+```
+cd Wallace
+python setup.py develop
+```
