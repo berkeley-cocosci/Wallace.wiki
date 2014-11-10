@@ -8,15 +8,23 @@ python --version
 
 If you do not have Python 2.7 installed, you can install it from the [Python website](https://www.python.org/downloads/).
 
-1. Install Wallace and its dependencies using pip (`pip install wallace`).
-2. Install the [Heroku toolbelt](https://toolbelt.heroku.com/).
-3. Sign up for accounts with the following services, which will make it possible for you to deploy Wallace experiments on the web: [psiTurk](https://psiturk.org/register), [Amazon Web Services](http://aws.amazon.com/), [Amazon Mechanical Turk](https://requester.mturk.com/) and [Heroku](https://www.heroku.com/).
-4. Place your psiTurk and Amazon Web Services credentials in `~/.psiturkconfig`. 
-5. Create a new Wallace experiment. Look through the existing experiments in the `/examples` folder, select one, and then create it, e.g. `wallace create --experiment bartlett1932`.
-6. `cd` into the newly-created experiment directory.
-7. Deploy your app for debugging `wallace debug`.
+2. Install Postgres from [postgresapp.com](http://postgresapp.com). You will need to adjust your path by running the following command:
+
+```
+export PATH="/Applications/Postgres.app/Contents/Versions/9.3/bin:$PATH"
+```
+
+3. Install Wallace and its dependencies using pip (`pip install wallace`). Or, if you want to develop with Wallace, follow the instructions below (in the section `Developing Wallace`).
+4. Install the [Heroku toolbelt](https://toolbelt.heroku.com/).
+5. Sign up for accounts with the following services, which will make it possible for you to deploy Wallace experiments on the web: [psiTurk](https://psiturk.org/register), [Amazon Web Services](http://aws.amazon.com/), [Amazon Mechanical Turk](https://requester.mturk.com/) and [Heroku](https://www.heroku.com/).
+6. Place your psiTurk and Amazon Web Services credentials in `~/.psiturkconfig`. 
+7. Create a new Wallace experiment. Look through the existing experiments in the `/examples` folder, select one, and then create it, e.g. `wallace create --experiment bartlett1932`.
+8. `cd` into the newly-created experiment directory.
+9. Deploy your app for debugging `wallace debug`.
 
 # Developing Wallace
+
+These instructions replace `pip install wallace`, for people who wish to install a development version.
 
 If you would like to develop Wallace, you will need to set up a virtual environment (you only need to run these commands once):
 
@@ -51,15 +59,7 @@ cd Wallace
 python setup.py develop
 ```
 
-Now we need to install dependencies. 
-
-First, install Postgres from [postgresapp.com](http://postgresapp.com). You will need to adjust your path by running the following command:
-
-```
-export PATH="/Applications/Postgres.app/Contents/Versions/9.3/bin:$PATH"
-```
-
-Then, install the python requirements by running the following command:
+Now we need to install dependencies. Install the python requirements by running the following command:
 
 ```
 pip install -r requirements.txt
