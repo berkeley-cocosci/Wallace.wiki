@@ -8,7 +8,7 @@ This involves first creating an API Key access file so that it can connect to yo
 
 You then will need to set up your command line installation of the Heroku toolset to be able to log in to your Heroku account. 
 
-# Creating your API Key access file[API Keys]
+# Creating your API Key access file
 
 ## psiTurk 
 
