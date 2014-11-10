@@ -42,9 +42,9 @@ If you would like to develop Wallace go to [Developing Wallace](https://github.c
     You won't need to interact with Heroku directly from here on out -- the Wallace command line tool handles all of that for you.
 
 ## Testing Wallace
-1. Change directory to the `Bartlett1932` demo.
+1. Change directory to the `bartlett1932` demo.
     ```
-    cd examples/Bartlett1932
+    cd examples/bartlett1932
     ```
 
 2. Run the demo.
