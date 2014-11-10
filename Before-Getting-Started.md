@@ -34,7 +34,6 @@ Place your psiTurk and Amazon Web Services credentials in `~/.psiturkconfig` (yo
 
 In your preferred text editor, edit the file to include the following text(filling in the ALL_CAPS with your relevant values):
 
-    ```
     $ cat ~/.psiturkconfig
     [AWS Access]
     aws_access_key_id = YOUR_AWS_ACCESS_KEY_ID
@@ -43,7 +42,6 @@ In your preferred text editor, edit the file to include the following text(filli
     [psiTurk Access]
     psiturk_access_key_id = YOUR_PSITURK_ACCESS_KEY_ID
     psiturk_secret_access_id = YOUR_PSITURK_SECRET_ACCESS_ID
-    ```
 
 ## Heroku
 
