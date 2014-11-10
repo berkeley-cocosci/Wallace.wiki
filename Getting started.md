@@ -35,9 +35,11 @@ If you would like to develop Wallace go to [Developing Wallace](https://github.c
 
 4. Sign up for [Heroku](https://www.heroku.com/), and install the [Heroku toolbelt](https://toolbelt.heroku.com/). Then log in from the command line:
 
-```
-heroku login
-```
+    ```
+    heroku login
+    ```
+
+    You won't need to interact with Heroku directly from here on out -- the Wallace command line tool handles all of that for you.
 
 7. Create a new Wallace experiment. Look through the existing experiments in the `/examples` folder, select one, and then create it, e.g. `wallace create --experiment bartlett1932`.
 8. `cd` into the newly-created experiment directory.
