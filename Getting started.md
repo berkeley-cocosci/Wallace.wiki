@@ -20,10 +20,10 @@ If you would like to develop Wallace go to [Developing Wallace](https://github.c
 
 3. Install Wallace and its dependencies using pip (`pip install wallace`). Or, if you want to develop with Wallace, follow the instructions below (in the section `Developing Wallace`).
 5. Sign up for accounts with the following services, which will make it possible for you to deploy Wallace experiments on the web: [psiTurk](https://psiturk.org/register), and [Amazon Web Services](http://aws.amazon.com/), [Amazon Mechanical Turk](https://requester.mturk.com/).
-6. Place your psiTurk and Amazon Web Services credentials in `~/.psiturkconfig`. The file should look like this:
+6. Place your psiTurk and Amazon Web Services credentials in `~/.psiturkconfig` (you may need to create this file; it should live in your home directory). The file should look like this:
 
     ```
-   $ cat ~/.psiturkconfig
+    $ cat ~/.psiturkconfig
     [AWS Access]
     aws_access_key_id = YOUR_AWS_ACCESS_KEY_ID
     aws_secret_access_key = YOUR_AWS_SECRET_ACCESS_KEY
