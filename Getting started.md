@@ -1,3 +1,5 @@
+If you just want to run experiments on Wallace go to [Running Wallace][]. If you would like to develop Wallace go to [Developing Wallace][]
+
 # Running Wallace
 
 1. You will need to have Python 2.7 installed. You can check what version of Python you have by running:
