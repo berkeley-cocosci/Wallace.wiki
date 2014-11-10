@@ -34,9 +34,9 @@
 8. `cd` into the newly-created experiment directory.
 9. Deploy your app for debugging `wallace debug`.
 
-# Developing Wallace
+## Developing Wallace
 
-These instructions replace `pip install wallace`, for people who wish to install a development version.
+These instructions replace `pip install wallace`, for people who wish to install a development version. If you have not completed Steps 1 and 2 in the instructions above, **make sure you do these steps before continuing**.
 
 If you would like to develop Wallace, you will need to set up a virtual environment (you only need to run these commands once):
 
@@ -76,3 +76,5 @@ Now we need to install dependencies. Install the python requirements by running 
 ```
 pip install -r requirements.txt
 ```
+
+Now, return to the rest of the setup instructions (starting with Step 4 above).
