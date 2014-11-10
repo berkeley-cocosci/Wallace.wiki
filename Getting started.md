@@ -18,11 +18,22 @@ If you do not have Python 2.7 installed, you can install it from the [Python web
 
 # Developing Wallace
 
-If you would like to develop Wallace, you will need to install the following dependencies:
+If you would like to develop Wallace, you will need to set up a virtual environment (you only need to run these commands once):
 
 ```
 pip install virtualenv
 pip install virtualenvwrapper
+export WORKON_HOME=~/Envs
+mkdir -p $WORKON_HOME
+source /usr/local/bin/virtualenvwrapper.sh
+mkvirtualenv wallace
+```
+
+In the future, you can work on your virtual environment by running:
+
+```
+source /usr/local/bin/virtualenvwrapper.sh
+workon wallace
 ```
 
 Now, clone the git repository:
@@ -31,4 +42,4 @@ Now, clone the git repository:
 git clone https://github.com/suchow/Wallace
 ```
 
-This will create a directory called `Wallace` in your current directory. Change into that directory, then set up a virtual environment:
+This will create a directory called `Wallace` in your current directory.
