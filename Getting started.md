@@ -50,3 +50,9 @@ This will create a directory called `Wallace` in your current directory. Change 
 cd Wallace
 python setup.py develop
 ```
+
+Now we need to install dependencies. First, install Postgres from [postgresapp.com](http://postgresapp.com). Then, run the following command:
+
+```
+pip install -r requirements.txt
+```
