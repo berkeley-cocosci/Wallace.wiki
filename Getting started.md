@@ -43,14 +43,14 @@ If you would like to develop Wallace go to [Developing Wallace](https://github.c
 
 ## Testing Wallace
 1. Change directory to the `Bartlett1932` demo.
-```
-cd examples/Bartlett1932
-```
+    ```
+    cd examples/Bartlett1932
+    ```
 
 2. Run the demo.
-```
-wallace debug
-```
+    ```
+    wallace debug
+    ```
 
 ## Developing Wallace
 
