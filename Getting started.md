@@ -17,7 +17,19 @@ export PATH="/Applications/Postgres.app/Contents/Versions/9.3/bin:$PATH"
 3. Install Wallace and its dependencies using pip (`pip install wallace`). Or, if you want to develop with Wallace, follow the instructions below (in the section `Developing Wallace`).
 4. Install the [Heroku toolbelt](https://toolbelt.heroku.com/).
 5. Sign up for accounts with the following services, which will make it possible for you to deploy Wallace experiments on the web: [psiTurk](https://psiturk.org/register), [Amazon Web Services](http://aws.amazon.com/), [Amazon Mechanical Turk](https://requester.mturk.com/) and [Heroku](https://www.heroku.com/).
-6. Place your psiTurk and Amazon Web Services credentials in `~/.psiturkconfig`. 
+6. Place your psiTurk and Amazon Web Services credentials in `~/.psiturkconfig`. The file should look like this:
+
+```
+$ cat ~/.psiturkconfig
+[AWS Access]
+aws_access_key_id = YOUR_AWS_ACCESS_KEY_ID
+aws_secret_access_key = YOUR_AWS_SECRET_ACCESS_KEY
+
+[psiTurk Access]
+psiturk_access_key_id = YOUR_PSITURK_ACCESS_KEY_ID
+psiturk_secret_access_id = YOUR_PSITURK_SECRET_ACCESS_ID
+```
+
 7. Create a new Wallace experiment. Look through the existing experiments in the `/examples` folder, select one, and then create it, e.g. `wallace create --experiment bartlett1932`.
 8. `cd` into the newly-created experiment directory.
 9. Deploy your app for debugging `wallace debug`.
