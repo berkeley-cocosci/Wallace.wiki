@@ -41,6 +41,17 @@ If you would like to develop Wallace go to [Developing Wallace](https://github.c
 
     You won't need to interact with Heroku directly from here on out -- the Wallace command line tool handles all of that for you.
 
+## Testing Wallace
+1. Change directory to the `Bartlett1932` demo.
+```
+cd examples/Bartlett1932
+```
+
+2. Run the demo.
+```
+wallace debug
+```
+
 ## Developing Wallace
 
 These instructions replace `pip install wallace`, for people who wish to install a development version. If you have not completed Steps 1 and 2 in the instructions above, **make sure you do these steps before continuing**.
