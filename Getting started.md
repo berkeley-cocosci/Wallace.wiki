@@ -10,7 +10,7 @@ If you would like to develop Wallace go to [Developing Wallace](https://github.c
     python --version
     ```
 
-    If you do not have Python 2.7 installed, you can install it from the [Python website (https://www.python.org/downloads/).
+    If you do not have Python 2.7 installed, you can install it from the [Python website] (https://www.python.org/downloads/).
 
 2. Install Postgres from [postgresapp.com](http://postgresapp.com). You will need to adjust your path by running the following command:
 
