@@ -25,14 +25,14 @@ pip install virtualenv
 pip install virtualenvwrapper
 export WORKON_HOME=~/Envs
 mkdir -p $WORKON_HOME
-source /usr/local/bin/virtualenvwrapper.sh
+source $(which virtualenvwrapper.sh)
 mkvirtualenv wallace
 ```
 
 In the future, you can work on your virtual environment by running:
 
 ```
-source /usr/local/bin/virtualenvwrapper.sh
+source $(which virtualenvwrapper.sh)
 workon wallace
 ```
 
