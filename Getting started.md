@@ -55,7 +55,9 @@ Now we need to install dependencies.
 
 First, install Postgres from [postgresapp.com](http://postgresapp.com). You will need to adjust your path by running the following command:
 
-`export PATH="/Applications/Postgres.app/Contents/Versions/9.3/bin:$PATH"`
+```
+export PATH="/Applications/Postgres.app/Contents/Versions/9.3/bin:$PATH"
+```
 
 Then, install the python requirements by running the following command:
 
