@@ -1,4 +1,5 @@
-If you just want to run experiments on Wallace go to [Running Wallace](https://github.com/suchow/Wallace/wiki/Getting-started#running-wallace). If you would like to develop Wallace go to [Developing Wallace](https://github.com/suchow/Wallace/wiki/Getting-started#developing-wallace).
+If you just want to run experiments on Wallace go to [Running Wallace](https://github.com/suchow/Wallace/wiki/Getting-started#running-wallace).   
+If you would like to develop Wallace go to [Developing Wallace](https://github.com/suchow/Wallace/wiki/Getting-started#developing-wallace).
 
 
 # Running Wallace
