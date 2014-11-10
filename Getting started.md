@@ -22,6 +22,7 @@ If you would like to develop Wallace, you will need to install the following dep
 
 ```
 pip install virtualenv
+pip install virtualenvwrapper
 ```
 
 Now, clone the git repository:
