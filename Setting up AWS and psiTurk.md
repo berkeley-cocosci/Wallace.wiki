@@ -1,5 +1,3 @@
-# Signing up for relevant services and creating accounts
-
 Before you can use Wallace you will need accounts with the following services, which will make it possible for you to deploy Wallace experiments on the web: [psiTurk](https://psiturk.org/register), [Amazon Web Services](http://aws.amazon.com/), [Amazon Mechanical Turk](https://requester.mturk.com/), & [Heroku](https://signup.heroku.com/identity).
 
 In addition to signing up for the relevant accounts you will need to set up your environment such that Wallace is able to access your accounts. 
