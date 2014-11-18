@@ -53,4 +53,4 @@ Then, log in from the command line:
     heroku login
 
 
-You won't need to interact with Heroku directly from here on out --- the Wallace command line tool handles all of that for you (**you're welcome**, :)).
+You won't need to interact with Heroku directly from here on out --- the Wallace command line tool handles that for you.
