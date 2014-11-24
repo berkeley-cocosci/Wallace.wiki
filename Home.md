@@ -14,7 +14,7 @@ If you would like to contribute to Wallace, start at [Developing Wallace](https:
 
 2. Install Postgres from [postgresapp.com](http://postgresapp.com). This will require downloading a zip file, unzipping the file and installing the unzipped application. 
 
-If you use the standard location for installing applications on OSX (namely `/Applications`), you will need to add  Postgres to your PATH environmental variable. You can adjust your path by running the following command:
+   You will then need to add Postgres to your PATH environmental variable. If you use the default location for installing applications on OSX (namely `/Applications`), you can adjust your path by running the following command:
 
     ```
     export PATH="/Applications/Postgres.app/Contents/Versions/9.3/bin:$PATH"
