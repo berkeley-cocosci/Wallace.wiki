@@ -18,7 +18,7 @@ If you would like to contribute to Wallace, start at [Developing Wallace](https:
     export PATH="/Applications/Postgres.app/Contents/Versions/9.3/bin:$PATH"
     ```
 
-3. Install Wallace and its dependencies using pip (`pip install wallace`). Or, if you want to develop with Wallace, follow the instructions below (in the section [Developing Wallace](https://github.com/suchow/Wallace/wiki/Getting-started#developing-wallace)).
+3. Install Wallace and its dependencies using pip (`pip install wallace`). Or, if you want to develop with Wallace, follow the instructions below (in the section [Developing Wallace](https://github.com/suchow/Wallace/wiki#developing-wallace)).
 
 ## Testing Wallace
 1. Change directory to the `bartlett1932` demo.
