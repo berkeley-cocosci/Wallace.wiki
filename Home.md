@@ -12,7 +12,9 @@ If you would like to contribute to Wallace, start at [Developing Wallace](https:
 
     If you do not have Python 2.7 installed, you can install it from the [Python website] (https://www.python.org/downloads/).
 
-2. Install Postgres from [postgresapp.com](http://postgresapp.com). You will need to adjust your path by running the following command:
+2. Install Postgres from [postgresapp.com](http://postgresapp.com). This will require downloading a zip file, unzipping the file and installing the unzipped application. 
+
+If you use the standard location for installing applications on OSX (namely `/Applications`), you will need to add  Postgres to your PATH environmental variable. You can adjust your path by running the following command:
 
     ```
     export PATH="/Applications/Postgres.app/Contents/Versions/9.3/bin:$PATH"
