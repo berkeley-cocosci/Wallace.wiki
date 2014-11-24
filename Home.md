@@ -1,8 +1,9 @@
-If you want to run experiments on Wallace, start at [Running Wallace](https://github.com/suchow/Wallace/wiki#running-wallace).   
-If you would like to contribute to Wallace, start at [Developing Wallace](https://github.com/suchow/Wallace/wiki#developing-wallace).
+This is a guide to running experiments on Wallace.
+   
+If, instead, you would like to contribute to Wallace, go to [Developing Wallace](https://github.com/suchow/Wallace/wiki#developing-wallace), which will take you through the steps necessary for setting up a development environment for Wallace.
 
 
-# Running Wallace
+# Getting Started: Running Wallace
 
 1. You will need to have Python 2.7 installed. You can check what version of Python you have by running:
 
@@ -10,7 +11,7 @@ If you would like to contribute to Wallace, start at [Developing Wallace](https:
     python --version
     ```
 
-    If you do not have Python 2.7 installed, you can install it from the [Python website] (https://www.python.org/downloads/).
+    If you do not have Python 2.7 installed, you can install it from the [Python website] (https://www.python.org/downloads/). 
 
 2. Install Postgres from [postgresapp.com](http://postgresapp.com). This will require downloading a zip file, unzipping the file and installing the unzipped application. 
 
