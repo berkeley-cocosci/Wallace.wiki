@@ -66,4 +66,4 @@ Then, install the python requirements by running the following command:
 pip install -r requirements.txt
 ```
 
-Once that's finished, we need to input the credentials for 3rd party applications such as Amazon Web Services (AWS), Amazon Mechanical Turk (AMT), PsiTurk & Heroku. 
+Once that's finished, we need to input the credentials for 3rd party applications such as [Amazon Web Services (AWS), Amazon Mechanical Turk (AMT), PsiTurk & Heroku.](https://github.com/suchow/Wallace/wiki/Setting-up-AWS,-psiTurk,-MTurk,-and-Heroku)
