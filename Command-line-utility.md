@@ -2,7 +2,7 @@
 # Commands
 * [`wallace verify`](#logs)
 * [`wallace debug`](#debug)
-* [`wallace sandbox](#sandbox)
+* [`wallace sandbox`](#sandbox)
 * [`wallace deploy`](#deploy)
 * [`wallace logs`](#logs)
 * [`wallace status`](#status)
