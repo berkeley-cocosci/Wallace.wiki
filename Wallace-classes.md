@@ -1,6 +1,6 @@
 # Conceptual Wallace
 
-This page provides a description of the core classes with which Wallace run's experiments. Below each class is described in detail, however, as a brief summary: At the highest level a Wallace experiment is instantiated as an Experiment. An experiment creates a number of Networks. Each Network is made up of Nodes and the Vectors that link them. Nodes create Infos which are sent along Vectors as Transmissions. Infos can be related to one another with Transformations.
+This page provides a description of the core classes with which Wallace runs experiments. Below each class is described in detail, however, as a brief summary: At the highest level a Wallace experiment is instantiated as an Experiment. An experiment creates a number of Networks. Each Network is made up of Nodes and the Vectors that link them. Nodes create Infos which are sent along Vectors as Transmissions. Infos can be related to one another with Transformations.
 
 The code for these classes can be found in models.py.
 
