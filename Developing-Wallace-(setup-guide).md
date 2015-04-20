@@ -6,7 +6,13 @@
     python --version
     ```
 
-If you do not have Python 2.7 installed, you can install it from the [Python website] (https://www.python.org/downloads/). 
+If you do not have Python 2.7 installed, you can install it from the [Python website] (https://www.python.org/downloads/).
+
+Or, if you know `brew`:
+
+```
+brew install python
+```
 
 If you have Python 3.x installed and and symlinked to the command `python` you will need to create a `virtualenv` that interprets the code as `python2.7` (because of compatibility with the `psiturk` module). Fortunately, we will be creating a virtual environment anyway, so as long as you run `brew install python` and you don't run into any errors because of your symlinks then you can just proceed with the instructions. If you do run into any errors, may god have pity on your soul (or your python installation… whichever proves to be easier). 
 
