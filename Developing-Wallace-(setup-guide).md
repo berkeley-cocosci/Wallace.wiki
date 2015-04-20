@@ -6,7 +6,9 @@
     python --version
     ```
 
-    If you do not have Python 2.7 installed, you can install it from the [Python website] (https://www.python.org/downloads/). 
+If you do not have Python 2.7 installed, you can install it from the [Python website] (https://www.python.org/downloads/). 
+
+If you have Python 3.x installed and and symlinked to the command `python` and you don't want to overwrite this symlink because in your general environment `python3` proves to be more useful, we will have to take a different route. Click this link to see how. TODO: Link to solution of setting up a python2 virtualenv in a python3 environment. 
 
 2. Install Postgres from [postgresapp.com](http://postgresapp.com). This will require downloading a zip file, unzipping the file and installing the unzipped application. 
 
