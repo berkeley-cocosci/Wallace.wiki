@@ -54,3 +54,9 @@ Then, log in from the command line:
 
 
 You won't need to interact with Heroku directly from here on out --- the Wallace command line tool handles that for you.
+
+## Ready to Wallace your first experiment‽
+
+Now you're all set up with the tools you need to work with Wallace. 
+
+Now it's time to test Wallace to make sure it's working on your system. [click here to see the next steps and demos](https://github.com/suchow/Wallace/wiki#testing-wallace).
