@@ -36,3 +36,8 @@ If, instead, you would like to contribute to Wallace, go to [Developing Wallace]
     ```
     wallace debug
     ```
+
+3. Then when wallace has loaded a server, in the prompt type:
+    ```
+    debug
+    ```
