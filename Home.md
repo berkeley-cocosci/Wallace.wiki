@@ -37,7 +37,9 @@ If, instead, you would like to contribute to Wallace, go to [Developing Wallace]
     wallace debug
     ```
 
-3. Then when wallace has loaded a server, in the prompt type:
+3. Then when wallace has loaded a server, you should see a prompt that looks somewhat like:
     ```
-    debug
+    Now serving on http://0.0.0.0:5000
+    [psiTurk server:on mode:sdbx #HITs:4]$
     ```
+    Into that prompt type, `debug`.
