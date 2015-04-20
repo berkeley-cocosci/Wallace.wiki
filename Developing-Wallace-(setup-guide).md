@@ -53,19 +53,26 @@ Now, navigate to the directory in which you want to house your development work 
 git clone https://github.com/suchow/Wallace
 ```
 
-This will create a directory called `Wallace` in your current directory. Change into the directory and then run `setup.py` with the argument `develop`:
+This will create a directory called `Wallace` in your current directory. 
+
+Change into your the new directory and make sure you are in your virtual environment before installing the dependencies (If you want to extra sure, run the command `workon wallace`, which will ensure that you are in the right virtual environment).
 
 ```
 cd Wallace
-python setup.py develop
 ```
 
-Now we need to install dependencies. Note, that you should be in your virtual environment before doing this. If you want to extra sure, run the command `workon wallace`, which will ensure that you are in the right virtual environment.
-
-Then, install the python requirements by running the following command:
+Now we need to install the dependencies by running the following command:
 
 ```
 pip install -r requirements.txt
 ```
+
+Then run `setup.py` with the argument `develop`:
+
+```
+python setup.py develop
+```
+
+
 
 Once that's finished, we need to input the credentials for 3rd party applications including Amazon Web Services (AWS), Amazon Mechanical Turk (AMT), PsiTurk & Heroku. [Instructions for this process as it applies to Wallace live at this page.](https://github.com/suchow/Wallace/wiki/Setting-up-AWS,-psiTurk,-MTurk,-and-Heroku)
