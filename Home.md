@@ -15,14 +15,14 @@ If, instead, you would like to contribute to Wallace, go to [Developing Wallace]
 
 2. Install Postgres from [postgresapp.com](http://postgresapp.com). This will require downloading a zip file, unzipping the file and installing the unzipped application. 
 
-   You will then need to add Postgres to your PATH environmental variable. If you use the default location for installing applications on OSX (namely `/Applications`), you can adjust your path by running the following command:
+   You will then need to add Postgres to your PATH environmental variable. If you use the default location for installing applications on OS X (namely `/Applications`), you can adjust your path by running the following command:
 
     ```
     export PATH="/Applications/Postgres.app/Contents/Versions/9.3/bin:$PATH"
     ```
-   NB: If you have installed a more recent version of Postgres(e.g., the [the upcoming version 9.4](https://github.com/PostgresApp/PostgresApp/releases/tag/9.4rc1)) you may need to alter that command slightly to accommodate the more recent version number. If you need to, or want to double check which version to include run    
+   NB: If you have installed a more recent version of Postgres (e.g., the [the upcoming version 9.4](https://github.com/PostgresApp/PostgresApp/releases/tag/9.4rc1)) you may need to alter that command slightly to accommodate the more recent version number. If you need to – or want to – double check which version to include, then run:    
     `ls /Applications/Postgres.app/Contents/Versions/`    
-    Whatever number that returns is the version number that you should place in the `export` command above. If it does not return a number, you have not installed Postgres correctly in you /Applications folder or something else is horribly wrong. :(
+    Whatever number that returns is the version number that you should place in the `export` command above. If it does not return a number, you have not installed Postgres correctly in your /Applications folder or something else is horribly wrong. :(
 
 3. Install Wallace and its dependencies using pip (`pip install wallace`). Or, if you want to develop with Wallace, follow the instructions below (in the section [Developing Wallace](https://github.com/suchow/Wallace/wiki/Developing-Wallace-(setup-guide))).
 
