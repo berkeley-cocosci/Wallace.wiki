@@ -1,4 +1,4 @@
-#### Shared properties
+### Shared properties
 
 All classes inherit a few shared properties from a classed called SharedMixin, which can be see in models.py. These properties are:
 
