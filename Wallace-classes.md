@@ -5,12 +5,45 @@ The classes have relationships to each other as shown in the diagram below. A Ne
 ![](https://github.com/suchow/Wallace/blob/master/wiki/images/class%20chart.png)
 Note that the arrow from Participant to Node is grey because this is a non-mandatory relationship.
 
+### Network
 
+The Network object a set of Nodes and Vectors. An experiment may involve multiple Networks, but communication is not possible between them.
+
+#### Attributes
+
++ *id* - a unique number for every entry. 1, 2, 3 and so on...
++ *creation_time* - the time at which the Network was created.
++ *property1* - a generic column that can be used to store experiment specific details in String form.
++ *property2*, *3*, *4* and *5* - same as above.
++ *failed* - boolean indicating whether the Network has failed which prompts Wallace to ignore it unless specified otherwise. Objects are usually failed to indicate something has gone wrong.
++ *time_of_death* - the time at which failing occurred.
++ *type* - a String giving the name of the class. Defaults to "network". This allows subclassing.
++ *max_size* - the maximum number of Nodes the Network can contain.
++ *full* - a boolean indicating whether the network has reached its max_size.
++ *role* - a String identifying the purpose of the Network. By defaults to "experiment", Wallace treats Networks with a role of "practice" differently. Custom values can be used. 
+
+### Node
+
+Each Node represents a single point in a single network. A Node must be within a Network and may also be associated with a Participant.
+
+#### Attributes
+
++ *id* - a unique number for every entry. 1, 2, 3 and so on...
++ *creation_time* - the time at which the Node was created.
++ *property1* - a generic column that can be used to store experiment specific details in String form.
++ *property2*, *3*, *4* and *5* - same as above.
++ *failed* - boolean indicating whether the Node has failed which prompts Wallace to ignore it unless specified otherwise. Objects are usually failed to indicate something has gone wrong.
++ *time_of_death* - the time at which failing occurred.
++ *type* - a String giving the name of the class. Defaults to "node". This allows subclassing.
++ *network_id* - the id of the network the node is in.
++ *network* - the network the node is in. This column is removed from the table upon export.
++ *participant_id* - the id of the participant the node is associated with.
++ *participant* - the participant the node is associated with. This column is removed from the table upon export.
 ### Participant
 
 The Participant object corresponds to a real world participant. Each person who takes part will have a corresponding entry in the Participant table. Participants can be associated with Nodes and Questions.
 
-## Attributes
+#### Attributes
 
 + *id* - a unique number for every entry. 1, 2, 3 and so on...
 + *creation_time* - the time at which the Participant was created.
@@ -38,10 +71,6 @@ The Participant object corresponds to a real world participant. Each person who 
     + *bad_data* - the participant finished, but their data was malformed
     + *missing notification* - this indicates that Wallace has inferred that an MTurk notification corresponding to this participant failed to arrive. This is an uncommon, but potentially serious issue.
 
-
-### Node
-
-Each Node represents a single point in a single network. A Node must be within a Network and may also be associated with a Participant. Columns in the Node table, additional to shared columns are:
 
 
 
