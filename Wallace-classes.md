@@ -79,10 +79,14 @@ An Info is a piece of information created by a Node. It can be sent along vector
 + *failed* - boolean indicating whether the Info has failed which prompts Wallace to ignore it unless specified otherwise. Objects are usually failed to indicate something has gone wrong.
 + *time_of_death* - the time at which failing occurred.
 + *type* - a String giving the name of the class. Defaults to "vector". This allows subclassing.
-+ *origin_id* - the id of the Node at which the vector originates.
-+ *origin* - the Node at which the vector originates. This column is removed upon export.
++ *origin_id* - the id of the Node that created the info.
++ *network_id* - the id of the network the info is in.
++ *contents* - the contents of the info. Must be stored as a String.
 
 #### Relationships
+
++ *origin* - the Node that created the info.
++ *network* - the network the info is in.
 
 ### Participant
 
