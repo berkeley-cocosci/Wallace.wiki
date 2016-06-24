@@ -176,8 +176,26 @@ The Participant object corresponds to a real world participant. Each person who 
     + *bad_data* - the participant finished, but their data was malformed
     + *missing notification* - this indicates that Wallace has inferred that an MTurk notification corresponding to this participant failed to arrive. This is an uncommon, but potentially serious issue.
 
+### Question
 
+A Question is a way to store information associated with a Participant as opposed to a Node (Infos are made by Nodes, not Participants). Questions are generally useful for storing responses debriefing questions etc.
 
+#### Columns
+
++ *id* - a unique number for every entry. 1, 2, 3 and so on...
++ *creation_time* - the time at which the Question was created.
++ *property1* - a generic column that can be used to store experiment specific details in String form.
++ *property2*, *3*, *4* and *5* - same as above.
++ *failed* - boolean indicating whether the Question has failed which prompts Wallace to ignore it unless specified otherwise. Objects are usually failed to indicate something has gone wrong.
++ *time_of_death* - the time at which failing occurred.
++ *type* - a String giving the name of the class. Defaults to "question". This allows subclassing.
++ *question_id* - a number. E.g., each participant might complete three questions numbered 1, 2, and 3.
++ *question* - the text of the question.
++ *response* - the participant's response. Stored as a string.
+
+#### Relationships
+
++ *participant* - the participant who answered the question.
 
 ### Methods common to all Nodes
 
