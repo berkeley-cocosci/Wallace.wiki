@@ -6,24 +6,19 @@ The classes have relationships to each other as shown in the diagram below. A Ne
 Note that the arrow from Participant to Node is grey because this is a non-mandatory relationship.
 
 
-### Shared properties
-
-All classes inherit a few shared properties from a classed called SharedMixin, which can be see in models.py. These properties are:
-
-+ *id* - a unique number of every entry in each table. 1, 2, 3 and so on...
-+ *creation_time* - the time at which the object was created.
-+ *property1* - a generic column that can be used to store experiment specific details in String form.
-+ *property2*, *3*, *4* and *5* - same as above.
-+ *failed* - boolean indicating whether the object has failed which prompts Wallace to ignore it unless specified otherwise. Objects are usually failed to indicate something has gone wrong.
-+ *time_of_death* - the time at which failing occurred.
-
 ### Participant
 
-The Participant object corresponds to a real world participant. In most cases each person who takes part will have a corresponding entry in the Participant table. Participants can be associated with Nodes and Questions.
+The Participant object corresponds to a real world participant. Each person who takes part will have a corresponding entry in the Participant table. Participants can be associated with Nodes and Questions.
 
-Columns in the Participant table in addition to those inherited from SharedMixin are:
+## Attributes
 
-+ *type* - a String giving the name of the class. Defaults to "participant". This allows experiments to subclass Participant.
++ *id* - a unique number for every entry. 1, 2, 3 and so on...
++ *creation_time* - the time at which the Participant was created.
++ *property1* - a generic column that can be used to store experiment specific details in String form.
++ *property2*, *3*, *4* and *5* - same as above.
++ *failed* - boolean indicating whether the Participant has failed which prompts Wallace to ignore it unless specified otherwise. Objects are usually failed to indicate something has gone wrong.
++ *time_of_death* - the time at which failing occurred.
++ *type* - a String giving the name of the class. Defaults to "participant". This allows subclassing.
 + *worker_id* - A String, the worker id of the participant.
 + *assignment_id* - A String, the assignment id of the participant.
 + *unique_id* - A String, a concatenation of the worker_id and assignment_id, used by psiTurk.
