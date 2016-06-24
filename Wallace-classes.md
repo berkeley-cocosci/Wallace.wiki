@@ -9,7 +9,7 @@ Note that the arrow from Participant to Node is grey because this is a non-manda
 
 The Network object a set of Nodes and Vectors. An experiment may involve multiple Networks, but communication is not possible between them.
 
-#### Attributes
+#### Columns
 
 + *id* - a unique number for every entry. 1, 2, 3 and so on...
 + *creation_time* - the time at which the Network was created.
@@ -26,7 +26,7 @@ The Network object a set of Nodes and Vectors. An experiment may involve multipl
 
 Each Node represents a single point in a single network. A Node must be within a Network and may also be associated with a Participant.
 
-#### Attributes
+#### Columns
 
 + *id* - a unique number for every entry. 1, 2, 3 and so on...
 + *creation_time* - the time at which the Node was created.
@@ -36,15 +36,18 @@ Each Node represents a single point in a single network. A Node must be within a
 + *time_of_death* - the time at which failing occurred.
 + *type* - a String giving the name of the class. Defaults to "node". This allows subclassing.
 + *network_id* - the id of the network the node is in.
-+ *network* - the network the node is in. This column is removed from the table upon export.
 + *participant_id* - the id of the participant the node is associated with.
-+ *participant* - the participant the node is associated with. This column is removed from the table upon export.
+
+#### Relationships
+
++ *network* - the network the node is in.
++ *participant* - the participant the node is associated with.
 
 ### Vector
 
 A vector is a directional link between two nodes. Nodes connected by a vector can transmit infos to each other, but because Vectors have a direction, two vectors are needed for bi-directional transmissions.
 
-#### Attributes
+#### Columns
 
 + *id* - a unique number for every entry. 1, 2, 3 and so on...
 + *creation_time* - the time at which the Vector was created.
@@ -54,17 +57,38 @@ A vector is a directional link between two nodes. Nodes connected by a vector ca
 + *time_of_death* - the time at which failing occurred.
 + *type* - a String giving the name of the class. Defaults to "vector". This allows subclassing.
 + *origin_id* - the id of the Node at which the vector originates.
-+ *origin* - the Node at which the vector originates. This column is removed upon export.
 + *destination_id* - the id of the Node at which the vector terminates.
-+ *destination* - the Node at which the vector terminates. This column is removed upon export.
 + *network_id* - the id of the network the vector is in.
-+ *network* - the network the vector is in. This column is removed from the table upon export.
+
+#### Relationships
+
++ *origin* - the Node at which the vector originates.
++ *destination* - the Node at which the vector terminates.
++ *network* - the network the vector is in.
+
+### Info
+
+An Info is a piece of information created by a Node. It can be sent along vectors.
+
+#### Columns
+
++ *id* - a unique number for every entry. 1, 2, 3 and so on...
++ *creation_time* - the time at which the Info was created.
++ *property1* - a generic column that can be used to store experiment specific details in String form.
++ *property2*, *3*, *4* and *5* - same as above.
++ *failed* - boolean indicating whether the Info has failed which prompts Wallace to ignore it unless specified otherwise. Objects are usually failed to indicate something has gone wrong.
++ *time_of_death* - the time at which failing occurred.
++ *type* - a String giving the name of the class. Defaults to "vector". This allows subclassing.
++ *origin_id* - the id of the Node at which the vector originates.
++ *origin* - the Node at which the vector originates. This column is removed upon export.
+
+#### Relationships
 
 ### Participant
 
 The Participant object corresponds to a real world participant. Each person who takes part will have a corresponding entry in the Participant table. Participants can be associated with Nodes and Questions.
 
-#### Attributes
+#### Columns
 
 + *id* - a unique number for every entry. 1, 2, 3 and so on...
 + *creation_time* - the time at which the Participant was created.
