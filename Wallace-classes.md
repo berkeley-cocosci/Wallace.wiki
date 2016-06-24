@@ -39,6 +39,27 @@ Each Node represents a single point in a single network. A Node must be within a
 + *network* - the network the node is in. This column is removed from the table upon export.
 + *participant_id* - the id of the participant the node is associated with.
 + *participant* - the participant the node is associated with. This column is removed from the table upon export.
+
+### Vector
+
+A vector is a directional link between two nodes. Nodes connected by a vector can transmit infos to each other, but because Vectors have a direction, two vectors are needed for bi-directional transmissions.
+
+#### Attributes
+
++ *id* - a unique number for every entry. 1, 2, 3 and so on...
++ *creation_time* - the time at which the Vector was created.
++ *property1* - a generic column that can be used to store experiment specific details in String form.
++ *property2*, *3*, *4* and *5* - same as above.
++ *failed* - boolean indicating whether the Vector has failed which prompts Wallace to ignore it unless specified otherwise. Objects are usually failed to indicate something has gone wrong.
++ *time_of_death* - the time at which failing occurred.
++ *type* - a String giving the name of the class. Defaults to "vector". This allows subclassing.
++ *origin_id* - the id of the Node at which the vector originates.
++ *origin* - the Node at which the vector originates. This column is removed upon export.
++ *destination_id* - the id of the Node at which the vector terminates.
++ *destination* - the Node at which the vector terminates. This column is removed upon export.
++ *network_id* - the id of the network the vector is in.
++ *network* - the network the vector is in. This column is removed from the table upon export.
+
 ### Participant
 
 The Participant object corresponds to a real world participant. Each person who takes part will have a corresponding entry in the Participant table. Participants can be associated with Nodes and Questions.
