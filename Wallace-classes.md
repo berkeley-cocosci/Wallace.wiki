@@ -20,7 +20,15 @@ The Network object a set of Nodes and Vectors. An experiment may involve multipl
 + *type* - a String giving the name of the class. Defaults to "network". This allows subclassing.
 + *max_size* - the maximum number of Nodes the Network can contain.
 + *full* - a boolean indicating whether the network has reached its max_size.
-+ *role* - a String identifying the purpose of the Network. By defaults to "experiment", Wallace treats Networks with a role of "practice" differently. Custom values can be used. 
++ *role* - a String identifying the purpose of the Network. By defaults to "experiment", Wallace treats Networks with a role of "practice" differently. Custom values can be used.
+
+#### Relationships
+
++ *all_nodes* - all the Nodes in the network. 
++ *all_vectors* - all the Vectors in the network.
++ *all_infos* - all the Infos in the network.
++ *networks_transmissions* - all the Transmissions in the network.
++ *networks_transformations* - all the Transformations in the network.
 
 ### Node
 
@@ -42,6 +50,12 @@ Each Node represents a single point in a single network. A Node must be within a
 
 + *network* - the network the node is in.
 + *participant* - the participant the node is associated with.
++ *all_outgoing_vectors* - all the vectors going out from this Node.
++ *all_incoming_vectors* - all the vectors coming in to this Node.
++ *all_infos* - all Infos created by this Node.
++ *all_outgoing_transmissions* - all Transmissions sent from this Node.
++ *all_incoming_transmissions* - all Transmissions sent to this Node.
++ *transformations_here* - all transformations that took place at this Node.
 
 ### Vector
 
@@ -65,6 +79,7 @@ A vector is a directional link between two nodes. Nodes connected by a vector ca
 + *origin* - the Node at which the vector originates.
 + *destination* - the Node at which the vector terminates.
 + *network* - the network the vector is in.
++ *all_transmissions* - all Transmissions sent along the Vector.
 
 ### Info
 
@@ -87,6 +102,9 @@ An Info is a piece of information created by a Node. It can be sent along vector
 
 + *origin* - the Node that created the info.
 + *network* - the network the info is in.
++ *all_transmissions* - all Transmissions of this Info.
++ *transformation_applied_to* - all Transformations of which this info is the info_in
++ *transformation_whence* - all Transformations of which this info is the info_out
 
 ### Transmission
 
@@ -175,6 +193,11 @@ The Participant object corresponds to a real world participant. Each person who 
     + *did_not_attend* - the participant finished, but failed the attention check
     + *bad_data* - the participant finished, but their data was malformed
     + *missing notification* - this indicates that Wallace has inferred that an MTurk notification corresponding to this participant failed to arrive. This is an uncommon, but potentially serious issue.
+
+#### Relationships
+
++ *all_questions* - all the questions associated with this participant.
++ *all_nodes* - all the Nodes associated with this participant.
 
 ### Question
 
