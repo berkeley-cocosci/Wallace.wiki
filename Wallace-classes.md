@@ -1,12 +1,13 @@
-# Conceptual Wallace
+The classes involved in the execution of a Wallace experiment are: Network, Node, Vector, Info, Transmission, Transformation, Participant and Question. The code for these classes can be found in models.py. All the classes have a corresponding data table and each instance is stored as a row in the corresponding table. Accordingly, each class is defined, in part, by the columns that constitute the table it is stored in. In addition, the classes have a number of functions that can be used to make it easier to write experiments.
 
-This page provides a description of the core classes with which Wallace runs experiments. Below each class is described in detail, however, as a brief summary: At the highest level a Wallace experiment is instantiated as an Experiment. An experiment creates a number of Networks. Each Network is made up of Nodes and the Vectors that link them. Nodes create Infos which are sent along Vectors as Transmissions. Infos can be related to one another with Transformations.
+A Network is a collection of Nodes and Vectors. A Node is a point in a Network. A Vector is a directional connection between two Nodes. An Info is a piece of information created by a Node. A Transmission is an instance of an Info being sent along a Vector. A Transformation is a relationship between two Infos. A Participant is an object corresponding to a real-world participant. A Question is a piece of information created by a Participant.
 
-The code for these classes can be found in models.py.
+[[images/class_chart.svg]]
 
-## Nodes
 
-Each Node represents a single point in a single network. A Node can be occupied by a participant, but can also be automated. Nodes have a number of useful functions that allows them to do things like connect to other nodes and send information to each other. Nodes also have a status that is either alive, dead or failed. Nodes are alive unless specified otherwise.
+#### Node
+
+Each Node represents a single point in a single network. A Node must belong to a Network and may also belongA Node can be occupied by a participant, but can also be automated. Nodes have a number of useful functions that allows them to do things like connect to other nodes and send information to each other. Nodes also have a status that is either alive, dead or failed. Nodes are alive unless specified otherwise.
 
 ### Methods common to all Nodes
 
