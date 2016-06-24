@@ -1,13 +1,24 @@
 The classes involved in the execution of a Wallace experiment are: Network, Node, Vector, Info, Transmission, Transformation, Participant and Question. The code for these classes can be found in models.py. All the classes have a corresponding data table and each instance is stored as a row in the corresponding table. Accordingly, each class is defined, in part, by the columns that constitute the table it is stored in. In addition, the classes have a number of functions that can be used to make it easier to write experiments.
 
-A Network is a collection of Nodes and Vectors. A Node is a point in a Network. A Vector is a directional connection between two Nodes. An Info is a piece of information created by a Node. A Transmission is an instance of an Info being sent along a Vector. A Transformation is a relationship between two Infos. A Participant is an object corresponding to a real-world participant. A Question is a piece of information created by a Participant.
+These classes have relationships to each other as shown in the diagram below. A Network is a collection of Nodes and Vectors. A Node is a point in a Network. A Vector is a directional connection between two Nodes. An Info is a piece of information created by a Node. A Transmission is an instance of an Info being sent along a Vector. A Transformation is a relationship between two Infos. A Participant is an object corresponding to a real-world participant. A Question is a piece of information created by a Participant.
 
-[[images/class_chart.svg]]
+![](https://github.com/suchow/Wallace/blob/master/wiki/images/class%20chart.png)
+Note that the arrow from Participant to Node is grey because this is a non-mandatory relationship.
 
+#### Shared properties
+
+All classes inherited a few shared properties from a classed called SharedMixin which can be see in models.py. These properties are:
+
++ id - a unique number of every entry in each table. 1, 2, 3 and so on...
++ creation_time - the time at which the object was created.
++ property1 - a generic column that can be used to store experiment specific details in String form.
++ property2, 3, 4 and 5 - same as above.
++ failed - boolean indicating whether the object has failed which prompts Wallace to ignore it unless specified otherwise. Objects are usually failed to indicate something has gone wrong.
++ time_of_death - the time at which failing occurred.
 
 #### Node
 
-Each Node represents a single point in a single network. A Node must belong to a Network and may also belongA Node can be occupied by a participant, but can also be automated. Nodes have a number of useful functions that allows them to do things like connect to other nodes and send information to each other. Nodes also have a status that is either alive, dead or failed. Nodes are alive unless specified otherwise.
+Each Node represents a single point in a single network. A Node must be within a Network and may also be associated with a Participant. Nodes have a number of useful functions that allows them to do things like connect to other nodes and send information to each other.
 
 ### Methods common to all Nodes
 
