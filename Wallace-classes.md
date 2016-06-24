@@ -32,15 +32,15 @@ Columns in the Participant table in addition to those inherited from SharedMixin
 + *base_pay* - The amount the participant was paid for finishing the experiment.
 + *bonus* - the amount the participant was paid as a bonus.
 + *status* - String representing the current status of the participant, can be:
-⋅⋅+ *working* - participant is working
-⋅⋅+ *submitted* - participant has submitted their work
-⋅⋅+ *approved* - their work has been approved and they have been paid
-⋅⋅+ *rejected* - their work has been rejected
-⋅⋅+ *returned* - they returned the hit before finishing
-⋅⋅+ *abandoned* - they ran out of time
-⋅⋅+ *did_not_attend* - the participant finished, but failed the attention check
-⋅⋅+ *bad_data* - the participant finished, but their data was malformed
-⋅⋅+ *missing notification* - this indicates that Wallace has inferred that an MTurk notification corresponding to this participant failed to arrive. This is an uncommon, but potentially serious issue.
+    + *working* - participant is working
+    + *submitted* - participant has submitted their work
+    + *approved* - their work has been approved and they have been paid
+    + *rejected* - their work has been rejected
+    + *returned* - they returned the hit before finishing
+    + *abandoned* - they ran out of time
+    + *did_not_attend* - the participant finished, but failed the attention check
+    + *bad_data* - the participant finished, but their data was malformed
+    + *missing notification* - this indicates that Wallace has inferred that an MTurk notification corresponding to this participant failed to arrive. This is an uncommon, but potentially serious issue.
 
 
 
