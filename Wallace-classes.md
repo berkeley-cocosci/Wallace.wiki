@@ -78,7 +78,7 @@ An Info is a piece of information created by a Node. It can be sent along vector
 + *property2*, *3*, *4* and *5* - same as above.
 + *failed* - boolean indicating whether the Info has failed which prompts Wallace to ignore it unless specified otherwise. Objects are usually failed to indicate something has gone wrong.
 + *time_of_death* - the time at which failing occurred.
-+ *type* - a String giving the name of the class. Defaults to "vector". This allows subclassing.
++ *type* - a String giving the name of the class. Defaults to "info". This allows subclassing.
 + *origin_id* - the id of the Node that created the info.
 + *network_id* - the id of the network the info is in.
 + *contents* - the contents of the info. Must be stored as a String.
@@ -87,6 +87,29 @@ An Info is a piece of information created by a Node. It can be sent along vector
 
 + *origin* - the Node that created the info.
 + *network* - the network the info is in.
+
+### Transmission
+
+A transmission represents an instance of an info being sent along a vector. Transmissions are not necessarily received when they are sent (like an email).
+
+#### Columns 
+
++ *id* - a unique number for every entry. 1, 2, 3 and so on...
++ *creation_time* - the time at which the Transmission was created.
++ *property1* - a generic column that can be used to store experiment specific details in String form.
++ *property2*, *3*, *4* and *5* - same as above.
++ *failed* - boolean indicating whether the Transmission has failed which prompts Wallace to ignore it unless specified otherwise. Objects are usually failed to indicate something has gone wrong.
++ *time_of_death* - the time at which failing occurred.
++ *type* - a String giving the name of the class. Defaults to "transmission". This allows subclassing.
++ *origin_id* - the id of the Node that sent the transmission.
++ *destination_id* - the id of the Node that the transmission was sent to.
++ *vector_id* - the id of the vector the info was sent along.
++ *network_id* - the id of the network the transmission is in.
++ *info_id* - the id of the info that was transmitted.
++ *receive_time* - the time at which the transmission was received.
++ *status* - the status of the transmission, can be:
+    + *pending* - transmission has been sent, but not received.
+    + *received* - transmissions has been sent and received.
 
 ### Participant
 
