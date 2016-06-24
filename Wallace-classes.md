@@ -111,6 +111,39 @@ A transmission represents an instance of an info being sent along a vector. Tran
     + *pending* - transmission has been sent, but not received.
     + *received* - transmissions has been sent and received.
 
+#### Relationships
+
++ *origin* - the Node that sent the transmission.
++ *destination* - the Node that the transmission was sent to.
++ *vector* - the vector the info was sent along.
++ *network* - the network the transmission is in.
++ *info* - the info that was transmitted.
+
+### Transformation
+
+A Transformation is a relationship between two infos. It is similar to how a Vector indicates a relationship between two Nodes, but whereas a Vector allows Nodes to Transmit to each other, Transformations don't allow Infos to do anything new. Instead they are a form of book-keeping allowing you to keep track of relationships between various Infos.
+
+#### Columns
+
++ *id* - a unique number for every entry. 1, 2, 3 and so on...
++ *creation_time* - the time at which the Transformation was created.
++ *property1* - a generic column that can be used to store experiment specific details in String form.
++ *property2*, *3*, *4* and *5* - same as above.
++ *failed* - boolean indicating whether the Transformation has failed which prompts Wallace to ignore it unless specified otherwise. Objects are usually failed to indicate something has gone wrong.
++ *time_of_death* - the time at which failing occurred.
++ *type* - a String giving the name of the class. Defaults to "transformation". This allows subclassing.
++ *node_id* - the id of the Node that did the transformation.
++ *network_id* - the id of the network the transmission is in.
++ *info_in_id* - the id of the info that was transformed.
++ *info_out_id* - the id of the info produced by the transformation.
+
+#### Relationships
+
++ *node* - the Node that did the transformation.
++ *network* - the network the transmission is in.
++ *info_in* - the info that was transformed.
++ *info_out* - the info produced by the transformation.
+
 ### Participant
 
 The Participant object corresponds to a real world participant. Each person who takes part will have a corresponding entry in the Participant table. Participants can be associated with Nodes and Questions.
