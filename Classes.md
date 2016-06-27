@@ -1,9 +1,8 @@
 The classes involved in a Wallace experiment are: [Network](https://github.com/suchow/Wallace/wiki/Classes#network), [Node](https://github.com/suchow/Wallace/wiki/Classes#node), [Vector](https://github.com/suchow/Wallace/wiki/Classes#vector), [Info](https://github.com/suchow/Wallace/wiki/Classes#info), [Transmission](https://github.com/suchow/Wallace/wiki/Classes#transmission), [Transformation](https://github.com/suchow/Wallace/wiki/Classes#transformation), [Participant](https://github.com/suchow/Wallace/wiki/Classes#participant) and [Question](https://github.com/suchow/Wallace/wiki/Classes#question). All of the classes have a corresponding table in the database, with each instance stored as a row in the relevant table. Accordingly, each class is defined, in part, by the columns that constitute the table it is stored in. In addition, the classes have relationships to other objects and a number of functions.
 
-The classes have relationships to each other as shown in the diagram below. A Network is a collection of Nodes and Vectors. A Node is a point in a Network. A Vector is a directional connection between two Nodes. An Info is a piece of information created by a Node. A Transmission is an instance of an Info being sent along a Vector. A Transformation is a relationship between two Infos. A Participant is an object corresponding to a real-world participant. A Question is a piece of information created by a Participant.
+The classes have relationships to each other as shown in the diagram below (be careful about which way the arrows point). A Network is a collection of Nodes. A Node is a point in a Network. A Vector is a directional connection between two Nodes. An Info is a piece of information created by a Node. A Transmission is an instance of an Info being sent along a Vector. A Transformation is a relationship between two Infos. A Participant is an object corresponding to a real-world participant. A Question is a piece of information created by a Participant.
 
-![](https://github.com/suchow/Wallace/blob/master/wiki/images/class%20chart.png)
-Note that the arrow from Participant to Node is grey because this is a non-mandatory relationship.
+![](https://github.com/suchow/Wallace/blob/master/wiki/images/class%20chart.jpg)
 
 ### Network
 
