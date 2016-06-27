@@ -30,6 +30,17 @@ The Network object a set of Nodes and Vectors. An experiment may involve multipl
 + *networks_transmissions* - all the Transmissions in the network.
 + *networks_transformations* - all the Transformations in the network.
 
+#### Functions
+
+network**.__repr__()**
+    Return a simple string representation of the network.
+
+network**.__json__()**
+    Return a json object with all the attributes of the network.
+
+network**.nodes([type, failed, participant_id])**
+    Return a list of nodes in the network. If specified, *type* filters by class and *participant_id* filters by the nodes' associated participants. By default failed nodes are excluded, to include only failed nodes use *failed=True*, for all node use *failed="all"*.
+
 ### Node
 
 Each Node represents a single point in a single network. A Node must be within a Network and may also be associated with a Participant.
