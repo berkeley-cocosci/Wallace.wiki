@@ -1,4 +1,4 @@
-*Please note, this page assumes you have read the page concerning the [other classes](https://github.com/suchow/Wallace/wiki/Classes).*
+*This page is part of the series ["Learning to use Wallace"](https://github.com/suchow/Wallace/wiki/Learning-to-use-Wallace)*
 
 The Experiment class is the final key class required by Wallace. The code for the Experiment class is in experiments.py. Unlike the other classes Experiments are not stored as an entry in a corresponding table, rather they are a set of instructions that tells the server what to do with the database when the server receives requests from outside. In order to run an experiment you will create your own custom subclass of the base Experiment class. The following describes the attributes and functions of the Experiment class.
 
