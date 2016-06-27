@@ -18,7 +18,7 @@ The Experiment class is the final key class required by Wallace. The code for th
 experiment**.\_\_init\_\_**(*session*)   
 Create the experiment class. Sets the value of attributes, see above.
 
-experiment**.add_node_to_network**(*node, network*)
+experiment**.add_node_to_network**(*node, network*)   
 Pass the *node* to *network.add_node()*.
 
 experiment**.attention_check**(*participant*)   
@@ -36,11 +36,23 @@ Return a boolean value indicating whether the *participant*'s data is acceptable
 experiment**.get_network_for_participant**(*participant*)   
 Return a network that the *participant* can join. If not networks are available returns None. By default participants can participate only once in each network and participants first complete networks with role="practice" before doing all other networks in a random order.
 
+experiment**.log**(*text, [key, force]*)   
+Print *text* to the logs. *key* will be appended to text. Logging is suppressed if verbose=False, but will still occur if *force*=True (by default it is False).
+
+experiment**.log_summary**()   
+Print a summary of participant statuses.
+
 experiment**.make_node_for_participant**(*participant, network*)
 Return a new node associated with the *participant* and in *network*. The type of node is determined by experiment.node_type().
 
 experiment**.networks**(*[role, full]*)   
 Return a list of networks. Can filter by *role* (String) and *full* (Boolean), both default to "all".
+
+experiment**.node_get_request**(*participant, node*)   
+Overwritable method that runs after a request from the front-end to get a node.
+
+experiment**.node_post_request**(*participant, node*)   
+Overwritable method that runs after a request from the front-end to make a node.
 
 experiment**.node_type**(*network*)   
 Return the class of node to be created for the passed *network*.
@@ -48,5 +60,20 @@ Return the class of node to be created for the passed *network*.
 experiment**.receive_transmissions**(*transmissions*)   
 Mark all *transmissions* as received.
 
+experiment**.recruit**()   
+Recruit more participants. This method runs whenever a participant successfully completes the experiment (participants who fail to finish successfully are automatically replaced). By default it recruits 1 participant at a time until all networks are full.
+
+experiment**.save**(objects)   
+Add *objects* to the database and then commit. This only needs to be done for networks and participants.
+
 experiment**.setup**()   
 Create networks if none are present.
+
+experiment**.submission_successful**(*participant*)   
+Overwritable method that runs after the *participant* completes the experiment and passes the data_check and attention_check(). By default does nothing.
+
+experiment**.vector_get_request**(*participant, vector*)   
+Overwritable method that runs after a request from the front-end to get a vector.
+
+experiment**.vector_post_request**(*participant, vector*)   
+Overwritable method that runs after a request from the front-end to make a vector.
