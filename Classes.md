@@ -38,6 +38,12 @@ Return a simple string representation of the network.
 network**.\_\_json\_\_**()   
 Return a json object with all the attributes of the network.
 
+network**.calculate_full**()
+Update attribute network.full to reflect current network size.
+
+network**.fail**()
+Set network.failed to True and network.time_of_death to now. Instruct all not-failed nodes in the network to fail.
+
 network**.infos**([*type, failed*])
 Return a list of infos in the network (i.e., infos made by nodes in the network). If specified, *type* filters by class. By default failed infos are excluded, to include only failed infos use *failed=True*, for all infos use *failed="all"*.
 
@@ -46,6 +52,9 @@ Return the node that most recently received a transmission.
 
 network**.nodes**([*type, failed, participant_id*])   
 Return a list of nodes in the network. If specified, *type* filters by class and *participant_id* filters by the nodes' associated participants. By default failed nodes are excluded, to include only failed nodes use *failed=True*, for all nodes use *failed="all"*.
+
+network**.print_verbose**()
+Print a verbose description of the network.
 
 network**.size**([*type, failed*])
 Return the number of nodes in the network. If specified, *type* filters by class. By default failed nodes are excluded, to include only failed nodes use *failed=True*, for all nodes use *failed="all"*.
