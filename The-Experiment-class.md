@@ -21,8 +21,17 @@ Create the experiment class. Sets the value of attributes, see above.
 experiment**.add_node_to_network**(*node, network*)   
 Pass the *node* to *network.add_node()*.
 
+experiment**.assignment_abandoned**(*participant*)   
+Runs when a notification from AWS is received indicating that *participant* has run out of time. Calls fail_participant.
+
+experiment**.assignment_returned**(*participant*)   
+Runs when a notification from AWS is received indicating that *participant* has returned the experiment assignment. Calls fail_participant.
+
 experiment**.attention_check**(*participant*)   
 Return a boolean value indicating whether the *participant*'s data is acceptable. This is mean to check the participant's data to determine that they paid attention. This check will run once the *participant* completes the experiment. By default performs no checks and returns True. See also experiment.data_check().
+
+experiment**.attention_check_failed**(*participant*)   
+Runs when *participant* has failed the attention_check. By default calls fail_participant.
 
 experiment**.bonus**(*participant*)   
 Return the value of the bonus to be paid to *participant*. By default returns 0.
@@ -33,8 +42,20 @@ Return a string that will be included in an email sent to the *participant* rece
 experiment**.data_check**(*participant*)   
 Return a boolean value indicating whether the *participant*'s data is acceptable. This is meant to check for missing or invalid data. This check will be run once the *participant* completes the experiment. By default performs no checks and returns True. See also, experiment.attention_check().
 
+experiment**.data_check_failed**(*participant*)   
+Runs when *participant* has failed the data_check. By default calls fail_participant.
+
+experiment**.fail_participant**(*participant*)   
+Instruct all *participant*'s unfailed nodes to fail.
+
 experiment**.get_network_for_participant**(*participant*)   
 Return a network that the *participant* can join. If not networks are available returns None. By default participants can participate only once in each network and participants first complete networks with role="practice" before doing all other networks in a random order.
+
+experiment**.info_get_request**(*node, infos*)   
+Overwritable method that runs after a request from the front-end from *node* to get infos.
+
+experiment**.info_post_request**(*node, info*)   
+Overwritable method that runs after a request from the front-end from *node* to make an info.
 
 experiment**.log**(*text, [key, force]*)   
 Print *text* to the logs. *key* will be appended to text. Logging is suppressed if verbose=False, but will still occur if *force*=True (by default it is False).
@@ -48,11 +69,11 @@ Return a new node associated with the *participant* and in *network*. The type o
 experiment**.networks**(*[role, full]*)   
 Return a list of networks. Can filter by *role* (String) and *full* (Boolean), both default to "all".
 
-experiment**.node_get_request**(*participant, node*)   
-Overwritable method that runs after a request from the front-end to get a node.
+experiment**.node_get_request**(*participant, [node, nodes]*)   
+Overwritable method that runs after a request from the front-end from *participant* to get a node/nodes.
 
 experiment**.node_post_request**(*participant, node*)   
-Overwritable method that runs after a request from the front-end to make a node.
+Overwritable method that runs after a request from the front-end from *participant* to make a node.
 
 experiment**.node_type**(*network*)   
 Return the class of node to be created for the passed *network*.
@@ -72,8 +93,20 @@ Create networks if none are present.
 experiment**.submission_successful**(*participant*)   
 Overwritable method that runs after the *participant* completes the experiment and passes the data_check and attention_check(). By default does nothing.
 
-experiment**.vector_get_request**(*participant, vector*)   
-Overwritable method that runs after a request from the front-end to get a vector.
+experiment**.transformation_get_request**(*node, transformations*)   
+Overwritable method that runs after a request from the front-end from *node* to get transformations.
 
-experiment**.vector_post_request**(*participant, vector*)   
-Overwritable method that runs after a request from the front-end to make a vector.
+experiment**.transformation_post_request**(*node, transformation*)   
+Overwritable method that runs after a request from the front-end from *node* to make a transformation.
+
+experiment**.transmission_get_request**(*node, transmissions*)   
+Overwritable method that runs after a request from the front-end from *node* to get transmissions.
+
+experiment**.transmission_post_request**(*node, transmission*)   
+Overwritable method that runs after a request from the front-end from *node* to send a transmission.
+
+experiment**.vector_get_request**(*node, vectors*)   
+Overwritable method that runs after a request from the front-end from *node* to get vectors.
+
+experiment**.vector_post_request**(*node, vector*)   
+Overwritable method that runs after a request from the front-end from *node* to make a vector.
