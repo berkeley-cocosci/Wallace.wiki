@@ -78,9 +78,6 @@ Overwritable method that runs after a request from the front-end from *participa
 experiment**.node_type**(*network*)   
 Return the class of node to be created for the passed *network*.
 
-experiment**.receive_transmissions**(*transmissions*)   
-Mark all *transmissions* as received.
-
 experiment**.recruit**()   
 Recruit more participants. This method runs whenever a participant successfully completes the experiment (participants who fail to finish successfully are automatically replaced). By default it recruits 1 participant at a time until all networks are full.
 
