@@ -32,13 +32,13 @@ The Network object a set of Nodes and Vectors. An experiment may involve multipl
 
 #### Functions
 
-network**.__repr__()**
+network.**\_\_repr\_\_**()   
 Return a simple string representation of the network.
 
-network**.__json__()**
+network**.\_\_json\_\_**()   
 Return a json object with all the attributes of the network.
 
-network**.nodes([type, failed, participant_id])**
+network**.nodes**([*type, failed, participant_id*])   
 Return a list of nodes in the network. If specified, *type* filters by class and *participant_id* filters by the nodes' associated participants. By default failed nodes are excluded, to include only failed nodes use *failed=True*, for all node use *failed="all"*.
 
 ### Node
@@ -230,3 +230,7 @@ A Question is a way to store information associated with a Participant as oppose
 #### Relationships
 
 + *participant* - the participant who answered the question.
+
+***
+
+***
