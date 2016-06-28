@@ -39,34 +39,34 @@ Return a simple string representation of the network.
 network**.\_\_json\_\_**()   
 Return a json object with all the attributes of the network.
 
-network**.calculate_full**()
+network**.calculate_full**()   
 Update attribute network.full to reflect current network size.
 
-network**.fail**()
+network**.fail**()   
 Set network.failed to True and network.time_of_death to now. Instruct all not-failed nodes in the network to fail.
 
-network**.infos**([*type, failed*])
+network**.infos**([*type, failed*])   
 Return a list of infos in the network (i.e., infos made by nodes in the network). If specified, *type* filters by class. By default failed infos are excluded, to include only failed infos use *failed=True*, for all infos use *failed="all"*.
 
-network**.latest_transmission_recipient**()
+network**.latest_transmission_recipient**()   
 Return the node that most recently received a transmission.
 
 network**.nodes**([*type, failed, participant_id*])   
 Return a list of nodes in the network. If specified, *type* filters by class and *participant_id* filters by the nodes' associated participants. By default failed nodes are excluded, to include only failed nodes use *failed=True*, for all nodes use *failed="all"*.
 
-network**.print_verbose**()
+network**.print_verbose**()   
 Print a verbose description of the network.
 
-network**.size**([*type, failed*])
+network**.size**([*type, failed*])   
 Return the number of nodes in the network. If specified, *type* filters by class. By default failed nodes are excluded, to include only failed nodes use *failed=True*, for all nodes use *failed="all"*.
 
-network**.transformations**([*type, failed*])
+network**.transformations**([*type, failed*])   
 Return a list of transformations in the network (i.e., transformations by nodes in the network). If specified, *type* filters by class. By default failed transformations are excluded, to include only failed transformations use *failed=True*, for all transformations use *failed="all"*.
 
-network**.transmissions**([*status, failed*])
+network**.transmissions**([*status, failed*])   
 Return a list of transmissions in the network. *status* can be "pending" or "received" (default is "all"). By default failed transmissions are excluded, to include only failed transmissions use *failed=True*, for all transmissions use *failed="all"*.
 
-network**.vectors**([*failed*])
+network**.vectors**([*failed*])   
 Return a list of vectors in the network. By default failed vectors are excluded, to include only failed vectors use *failed=True*, for all vectors use *failed="all"*.
 
 ### Node
