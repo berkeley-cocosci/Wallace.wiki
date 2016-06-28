@@ -10,6 +10,7 @@ While we think Wallace is easy to use, having been designed to be flexible enoug
 
 ### Creating new experiments
 * Experiment directory structure
+* config.txt
 * Wallace.js
 
 ### Example walkthroughs
