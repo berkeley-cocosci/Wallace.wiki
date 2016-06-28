@@ -9,7 +9,7 @@ While we think Wallace is easy to use, having been designed to be flexible enoug
 * Web API
 
 ### Creating new experiments
-* Required folder structure
+* Experiment directory structure
 
 ### Example walkthroughs
 * Bartlett1932 walkthrough
