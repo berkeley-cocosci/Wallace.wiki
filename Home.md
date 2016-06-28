@@ -1,4 +1,4 @@
-New to Wallace? Start [here](https://github.com/suchow/Wallace/wiki/Developing-Wallace-(setup-guide)).
+New to Wallace? Start [here](https://github.com/suchow/Wallace/wiki/Running-experiments).
 
 Want to learn more? Try [here](https://github.com/suchow/Wallace/wiki/Learning-to-use-Wallace).
 
