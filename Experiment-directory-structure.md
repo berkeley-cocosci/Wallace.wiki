@@ -2,7 +2,7 @@ Wallace is flexible with regards to the form the front end takes. However, there
 
 ![](https://github.com/suchow/Wallace/blob/master/wiki/images/directories.jpg)
 
-Blue items are required directories (the experiment directory itself can have any name), green items are required files (the README file can be either a txt file or a md file), and red items are forbidden files that will cause conflict at run time. 
+Blue items are required directories (the experiment directory itself can have any name), green items are required files (the README file can be either a txt file or a md file), and red items are forbidden files that will cause a conflict at run time. 
 
 #### config.txt
 
