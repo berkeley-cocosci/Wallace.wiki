@@ -1,7 +1,15 @@
-While we think Wallace is easy to use, it was designed to be flexible enough to handle a wide range of experimental designs. Accordingly, it requires some effort. For newcomers to Wallace, we suggest you start by reading the following wiki pages:
+While we think Wallace is easy to use, having been designed to be flexible enough to handle a wide range of experimental designs, it requires some effort to get up to speed. For newcomers to Wallace, we suggest you start by reading the following wiki pages:
 
+### Key concepts in Wallace
 * [Classes](https://github.com/suchow/Wallace/wiki/Classes)
 * [The Experiment class](https://github.com/suchow/Wallace/wiki/The-Experiment-class)
+
+### Wallace as a web app
 * [Communicating with the server](https://github.com/suchow/Wallace/wiki/Communicating-with-the-server)
-* API
+* Web API
+
+### Creating new experiments
+* Required folder structure
+
+### Example walkthroughs
 * Bartlett1932 walkthrough
