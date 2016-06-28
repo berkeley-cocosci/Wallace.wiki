@@ -36,7 +36,7 @@ This is a required directory. It is suggested that css files are stored here.
 
 A number of files cannot be included in the experiment directory. This is because, when Wallace runs, it inserts a number of required files into the experiment directory and will overwrite any files with the same name. The files are as follows:
 
-+ compete.html - this html page shows when wallace is run in debug mode and the experiment is complete.
++ complete.html - this html page shows when wallace is run in debug mode and the experiment is complete.
 + error_wallace.html - this is a flexible error page that shows when something goes wrong.
 + launch.html - this page is shown when the /launch route is pinged and the experiment starts successfully.
 + robots.txt - this file is returned to bots (e.g. from google) that bump into the experiment when crawling the internet.
