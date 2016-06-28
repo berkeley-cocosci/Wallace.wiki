@@ -1,7 +1,7 @@
 ###Wallace
 ####An automated platform for online, experimental evolution
 
-New to Wallace? Start [here](https://github.com/suchow/Wallace/wiki/Running-experiments).
+Want to take Wallace for a test drive? Start [here](https://github.com/suchow/Wallace/wiki/Installing-Wallace-(for-users)).
 
 Want to learn more? Try [here](https://github.com/suchow/Wallace/wiki/Wallace-basics).
 
