@@ -9,7 +9,7 @@ While we think Wallace is easy to use, having been designed to be flexible enoug
 * Web API
 
 ### Creating new experiments
-* Experiment directory structure
+* [Experiment directory structure](https://github.com/suchow/Wallace/wiki/Experiment-directory-structure)
 * config.txt
 * Wallace.js
 
