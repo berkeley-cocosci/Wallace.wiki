@@ -1,6 +1,6 @@
 New to Wallace? Start [here](https://github.com/suchow/Wallace/wiki/Running-experiments).
 
-Want to learn more? Try [here](https://github.com/suchow/Wallace/wiki/Learning-to-use-Wallace).
+Want to learn more? Try [here](https://github.com/suchow/Wallace/wiki/Wallace-basics).
 
 Ready to run your own experiments? Head [here](https://github.com/suchow/Wallace/wiki/Running-experiments).   
 
