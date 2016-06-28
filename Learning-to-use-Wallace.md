@@ -10,6 +10,7 @@ While we think Wallace is easy to use, having been designed to be flexible enoug
 
 ### Creating new experiments
 * Experiment directory structure
+* Wallace.js
 
 ### Example walkthroughs
 * Bartlett1932 walkthrough
