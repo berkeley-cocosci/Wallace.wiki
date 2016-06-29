@@ -1,12 +1,12 @@
 *This page is part of the series "[Wallace basics](https://github.com/suchow/Wallace/wiki/Wallace-basics)".*
 
-The Experiment class is the final key class required by Wallace. The code for the Experiment class is in experiments.py. Unlike the other classes Experiments are not stored as an entry in a corresponding table, rather they are a set of instructions that tells the server what to do with the database when the server receives requests from outside. In order to run an experiment you will create your own custom subclass of the base Experiment class. The following describes the attributes and functions of the Experiment class.
+Experiments are run in Wallace by creating a custom subclass of the base Experiment class. The code for the Experiment class is in experiments.py. Unlike the [other classes](https://github.com/suchow/Wallace/wiki/Classes), each experiment involves only a single Experiment object and it is not stored as an entry in a corresponding table, rather Experiments are a set of instructions that tell the server what to do with the database when the server receives requests from outside.
 
 #### Attributes
 
 + verbose - Boolean, determines whether the experiment logs output when running. Default is True.
 + task - String, the name of the experiment. Default is "Experiment title".
-+ session - session, the experiments connection to the database.
++ session - session, the experiment's connection to the database.
 + practice_repeats - int, the number of practice networks (see [Network.role](https://github.com/suchow/Wallace/wiki/Classes#columns)). Default is 0.
 + experiment_repeats - int, the number of non practice networks (see [Network.role](https://github.com/suchow/Wallace/wiki/Classes#columns)). Default is 0.
 + recruiter - Recruiter, the Wallace class that recruits participants. Default is PsiTurkRecruiter.
@@ -39,6 +39,12 @@ Return the value of the bonus to be paid to *participant*. By default returns 0.
 experiment**.bonus_reason**(*participant*)
 Return a string that will be included in an email sent to the *participant* receiving a bonus. By default it is "Thank you for participant! Here is your bonus."
 
+experiment**.create_network**()
+Return a new network. By default, the type of network is determined by experiment.network_type(). If the experiment uses networks of different types, or needs to pass argument to the network's __init__() method, this function should be overwritten. Otherwise, it is simpler to overwrite network_type().
+
+experiment**.create_node**(*participant, network*)
+Return a new node associated with the *participant* and in *network*. By default, the type of node is determined by experiment.node_type(). If the experiment uses nodes of different types, or needs to pass argument to the node's __init__() method, this function should be overwritten. Otherwise, it is simpler to overwrite node_type().
+
 experiment**.data_check**(*participant*)   
 Return a boolean value indicating whether the *participant*'s data is acceptable. This is meant to check for missing or invalid data. This check will be run once the *participant* completes the experiment. By default performs no checks and returns True. See also, experiment.attention_check().
 
@@ -63,9 +69,6 @@ Print *text* to the logs. *key* will be appended to text. Logging is suppressed 
 experiment**.log_summary**()   
 Print a summary of participant statuses.
 
-experiment**.make_node_for_participant**(*participant, network*)
-Return a new node associated with the *participant* and in *network*. The type of node is determined by experiment.node_type().
-
 experiment**.networks**(*[role, full]*)   
 Return a list of networks. Can filter by *role* (String) and *full* (Boolean), both default to "all".
 
@@ -75,8 +78,11 @@ Overwritable method that runs after a request from the front-end from *participa
 experiment**.node_post_request**(*participant, node*)   
 Overwritable method that runs after a request from the front-end from *participant* to make a node.
 
-experiment**.node_type**(*network*)   
-Return the class of node to be created for the passed *network*.
+experiment**.network_type**()   
+Return the class of network to be created. See create_network().
+
+experiment**.node_type**()   
+Return the class of node to be created. See create_node().
 
 experiment**.recruit**()   
 Recruit more participants. This method runs whenever a participant successfully completes the experiment (participants who fail to finish successfully are automatically replaced). By default it recruits 1 participant at a time until all networks are full.
