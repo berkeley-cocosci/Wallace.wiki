@@ -1,0 +1,21 @@
+The Wallace server comes with a number of pre-existing routes by which the front-end can communicate with the back end. Many of these routes correspond to specific functions of Wallace's [classes](https://github.com/suchow/Wallace/wiki/Classes), particularly Node.
+
+#### Miscellaneous routes
+
+*/ad_address/\<mode\>/\<hit_id\>* [get]
+Used to get the address of the experiment on the psiTurk server and to return participants to MTurk upon completion of the experiment. This route is pinged automatically by the function `submit_assignment` in wallace.js.
+
+*/summary* [get]
+Returns a summary of the statuses of Participants.
+
+*/\<page>* [get]
+Returns the html page with the name \<page\>
+
+#### Experiment routes
+
+*/experiment_property/\<property\>* [get]
+Returns the value of the requested property as a json. Value can be accessed with `response.<prop>`.
+
+*/launch* [post]
+Initializes the experiment and opens recruitment. This route is automatically pinged by Wallace.
+
