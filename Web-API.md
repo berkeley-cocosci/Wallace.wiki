@@ -22,12 +22,12 @@ Returns the value of the requested property as a json `response.<prop>`.
 **/launch** [post]   
 Initializes the experiment and opens recruitment. This route is automatically pinged by Wallace.
 
-**/network/\<network_id> [get]
+**/network/\<network_id>** [get]
 Returns a json description of the requested network as `response.network`.
 
-**/participant/\<participant_id> [get]
+**/participant/\<participant_id>** [get]
 Returns a json description of the requested participant as `response.participant`.
 
-**/participant/\<worker_id>/\<hit_id>/\<assignment_id>/\<mode> [post]
+**/participant/\<worker_id>/\<hit_id>/\<assignment_id>/\<mode>** [post]
 Create a participant. Returns a json description of the participant as `response.participant`.
 
