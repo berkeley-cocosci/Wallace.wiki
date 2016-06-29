@@ -1,4 +1,4 @@
-Wallace is flexible with regards to the form the front end takes. However, there are a number of required files and folders. You can verify that a directory is compatible by running `wallace verify` from a terminal within the directory. Though just because these checks pass doesn't mean the experiment will run! The minimal required structure is as follows:
+Wallace is flexible with regards to the form the front end takes. However, there are a number of required or forbidden files. You can verify that a directory is compatible by running `wallace verify` from a terminal within the directory. Though just because these checks pass doesn't mean the experiment will run! The minimal required structure is as follows:
 
 ![](https://github.com/suchow/Wallace/blob/master/wiki/images/directories.jpg)
 
