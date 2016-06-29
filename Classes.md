@@ -2,13 +2,13 @@
 
 The classes involved in a Wallace experiment are: [Network](https://github.com/suchow/Wallace/wiki/Classes#network), [Node](https://github.com/suchow/Wallace/wiki/Classes#node), [Vector](https://github.com/suchow/Wallace/wiki/Classes#vector), [Info](https://github.com/suchow/Wallace/wiki/Classes#info), [Transmission](https://github.com/suchow/Wallace/wiki/Classes#transmission), [Transformation](https://github.com/suchow/Wallace/wiki/Classes#transformation), [Participant](https://github.com/suchow/Wallace/wiki/Classes#participant) and [Question](https://github.com/suchow/Wallace/wiki/Classes#question). The code for all these classes can be seen in models.py. All of the classes have a corresponding table in the database, with each instance stored as a row in the relevant table. Accordingly, each class is defined, in part, by the columns that constitute the table it is stored in. In addition, the classes have relationships to other objects and a number of functions.
 
-The classes have relationships to each other as shown in the diagram below (be careful about which way the arrows point). A Network is a collection of Nodes. A Node is a point in a Network. A Vector is a directional connection between two Nodes. An Info is a piece of information created by a Node. A Transmission is an instance of an Info being sent along a Vector. A Transformation is a relationship between two Infos. A Participant is an object corresponding to a real-world participant. A Question is a piece of information created by a Participant.
+The classes have relationships to each other as shown in the diagram below (be careful about which way the arrows point). A Node is a point in a Network that might be associated with a Participant. A Vector is a directional connection between two Nodes. An Info is a piece of information created by a Node. A Transmission is an instance of an Info being sent along a Vector. A Transformation is a relationship between two Infos. A Question is a piece of information created by a Participant.
 
 ![](https://github.com/suchow/Wallace/blob/master/wiki/images/class%20chart.jpg)
 
 ### Network
 
-The Network object a set of Nodes and Vectors. An experiment may involve multiple Networks, but communication is not possible between them.
+The Network object can be imagined as a set of other objects with some functions that perform operations over those objects. The objects that Networks have direct access to are all the Nodes in the network, the Vectors between those Nodes, Infos created by those Nodes, Transmissions sent along the Vectors by those Nodes and Transformations of those Infos. Participants and Questions do not exist within Networks. An experiment may involve multiple Networks, Transmissions can only occur within networks, not between them.
 
 #### Columns
 
@@ -21,7 +21,7 @@ The Network object a set of Nodes and Vectors. An experiment may involve multipl
 + *type* - a String giving the name of the class. Defaults to "network". This allows subclassing.
 + *max_size* - the maximum number of Nodes the Network can contain.
 + *full* - a boolean indicating whether the network has reached its max_size.
-+ *role* - a String identifying the purpose of the Network. By defaults to "experiment", Wallace treats Networks with a role of "practice" differently. Custom values can be used.
++ *role* - a String identifying the purpose of the Network. Any value can be used, but by default Wallace treats Networks with a role of "practice" differently.
 
 #### Relationships
 
@@ -98,7 +98,7 @@ Each Node represents a single point in a single network. A Node must be within a
 
 ### Vector
 
-A vector is a directional link between two nodes. Nodes connected by a vector can transmit infos to each other, but because Vectors have a direction, two vectors are needed for bi-directional transmissions.
+A vector is a directional link between two nodes. Nodes connected by a vector can send Transmissions to each other, but because Vectors have a direction, two Vectors are needed for bi-directional Transmissions.
 
 #### Columns
 
@@ -122,7 +122,7 @@ A vector is a directional link between two nodes. Nodes connected by a vector ca
 
 ### Info
 
-An Info is a piece of information created by a Node. It can be sent along vectors.
+An Info is a piece of information created by a Node. It can be sent along Vectors as part of a Transmission.
 
 #### Columns
 
@@ -147,7 +147,7 @@ An Info is a piece of information created by a Node. It can be sent along vector
 
 ### Transmission
 
-A transmission represents an instance of an info being sent along a vector. Transmissions are not necessarily received when they are sent (like an email).
+A transmission represents an instance of an Info being sent along a Vector. Transmissions are not necessarily received when they are sent (like an email) and must also be received by the Node they are sent to.
 
 #### Columns 
 
@@ -178,7 +178,7 @@ A transmission represents an instance of an info being sent along a vector. Tran
 
 ### Transformation
 
-A Transformation is a relationship between two infos. It is similar to how a Vector indicates a relationship between two Nodes, but whereas a Vector allows Nodes to Transmit to each other, Transformations don't allow Infos to do anything new. Instead they are a form of book-keeping allowing you to keep track of relationships between various Infos.
+A Transformation is a relationship between two Infos. It is similar to how a Vector indicates a relationship between two Nodes, but whereas a Vector allows Nodes to Transmit to each other, Transformations don't allow Infos to do anything new. Instead they are a form of book-keeping allowing you to keep track of relationships between various Infos.
 
 #### Columns
 
