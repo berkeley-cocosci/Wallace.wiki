@@ -2,35 +2,15 @@ Wallace is flexible with regards to the form the front end takes. However, there
 
 ![](https://github.com/suchow/Wallace/blob/master/wiki/images/directories.jpg)
 
-Blue items are required directories (the experiment directory itself can have any name), green items are required files (the README file can be either a txt file or a md file), and red items are forbidden files that will cause a conflict at run time. 
+Blue items are (optional) directories (note that the experiment directory can have any name), green items are required files (the README file can be either a txt file or a md file), and red items are forbidden files that will cause a conflict at run time. 
 
-#### config.txt
+#### Required files
 
-The config file contains a variety of parameters that affect how Wallace runs. For more info see...
++ config.txt - The config file contains a variety of parameters that affect how Wallace runs. For more info see...
 
-#### experiment.py
++ experiment.py - This is a python file containing the custom experiment code.
 
-This is a python file containing the custom experiment code.
-
-#### README.txt/md
-
-This (hopefully) contains a helpful description of the experiment.
-
-#### templates
-
-This is a required directory. It is suggested that all html files required by the experiment are stored here (or in subdirectories).
-
-#### static
-
-This is a required directory. It is suggested that this directory stores all required assets other than html files, such as css files, javascript files, images and so on.
-
-#### scripts
-
-This is a required directory. It is suggested that all scripts are stored here.
-
-#### css
-
-This is a required directory. It is suggested that css files are stored here.
++ README.txt/md - This (hopefully) contains a helpful description of the experiment.
 
 #### Forbidden files
 
