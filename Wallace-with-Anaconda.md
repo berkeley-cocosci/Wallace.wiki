@@ -1,4 +1,4 @@
-If you are interested in developing Wallace but already use [Anaconda](https://www.continuum.io/downloads), you'll need to slightly adapt the installation instructions from those included in the standard instructions for Wallace.
+If you are interested in developing Wallace but already use [Anaconda](https://www.continuum.io/downloads), you'll need to slightly adapt the standard instructions for Wallace.
 
 ## Install Wallace
 
