@@ -8,6 +8,8 @@ Wallace is executed from the command line with the following commands:
 * [`wallace export`](#export)
 * [`wallace summary`](#summary)
 * [`wallace qualify`](#qualify)
+* [`wallace hibernate`](#hibernate)
+* [`wallace awaken`](#awaken)
 
 ###verify
 Verifies that a directory is a Wallace-compatible app.
@@ -44,3 +46,11 @@ Prints a summary of the participant table to the command line. You must specify 
 `--value <value>`   
 `--worker <worker_id>`   
 Assigns qualification `qualification_id` with value `value` to worker `worker_id`. This is useful when compensating workers if something goes wrong with the experiment.
+
+###hibernate
+`--app <app>`   
+Temporarily scales down the specified app to save money. All dynos are removed and so are many of the add-ons. Hibernating apps are non-functional. It is likely that the app will not be entirely free while hibernating. To restore the app use `awaken`.
+
+###awaken
+`--app <app>`   
+Retore a hibernating app.
