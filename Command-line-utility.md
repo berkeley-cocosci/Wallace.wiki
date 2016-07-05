@@ -10,6 +10,8 @@ Wallace is executed from the command line with the following commands:
 * [`wallace qualify`](#qualify)
 * [`wallace hibernate`](#hibernate)
 * [`wallace awaken`](#awaken)
+* [`wallace create`](#create)
+
 
 ###verify
 Verifies that a directory is a Wallace-compatible app.
@@ -29,7 +31,8 @@ Runs the experiment on MTurk's sandbox using Heroku as a server. If `--verbose` 
 Runs the experiment live on MTurk using Heroku as a server. If `--verbose` is included more detailed logs are printed to the command line. If `--app` is specified the app on heroku will have that name.
 
 ###logs
-Opens the Wallace logs in Papertrail.
+`--app <app>   
+Opens the app's logs in Papertrail.
 
 ###status
 Returns the status of an experiment.
@@ -54,3 +57,8 @@ Temporarily scales down the specified app to save money. All dynos are removed a
 ###awaken
 `--app <app>`   
 Retore a hibernating app.
+
+
+###create
+`--example <demo>`   
+Copies the `<demo>` experiment from the examples directory to the command line location. `<demo>` must be the name of a directory with the examples directory. The default is `bartlett1932`.
