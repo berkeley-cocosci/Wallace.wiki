@@ -13,7 +13,7 @@
 Verifies that a directory is a Wallace-compatible app.
 
 ##debug
-`--verbose`
+`--verbose`   
 Runs the experiment locally. If `--verbose` is included more detailed logs are printed to the command line.
 
 ##sandbox
