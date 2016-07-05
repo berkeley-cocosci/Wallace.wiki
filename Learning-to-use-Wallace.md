@@ -16,6 +16,11 @@
 ##### Example walkthroughs
 * Bartlett1932 walkthrough
 
-### Intermediate
-
 ### Advanced
+
+##### Experimental design
+* Changing route behavior and making new routes
+* Sending requests from within Wallace
+
+##### Running experiments
+* Compensating workers
