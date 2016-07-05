@@ -27,3 +27,4 @@
 
 ##### Running experiments
 * Compensating workers
+* Monitoring a live experiment
