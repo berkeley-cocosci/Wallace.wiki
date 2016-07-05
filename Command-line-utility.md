@@ -43,4 +43,4 @@ Prints a summary of the participant table to the command line. You must specify 
 `--qualification <qualification_id>`   
 `--value <value>`   
 `--worker <worker_id>`   
-Assigns the qualification with the specified `qualification_id` to the worker with the specified `worker_id` with the specified `value`. This is useful when compensating workers if something goes wrong with the experiment.
+Assigns qualification `qualification_id` with value `value` to worker `worker_id`. This is useful when compensating workers if something goes wrong with the experiment.
