@@ -17,12 +17,12 @@ Runs the experiment locally. If `--verbose` is included more detailed logs are p
 
 ##sandbox   
 `--verbose`   
-`--app <name>`
+`--app <name>`   
 Runs the experiment on MTurk's sandbox using Heroku as a server. If `--verbose` is included more detailed logs are printed to the command line. If `--app` is specified the app on heroku will have that name.
 
 ##deploy
 `--verbose`   
-`--app <name>`
+`--app <name>`   
 Runs the experiment live on MTurk using Heroku as a server. If `--verbose` is included more detailed logs are printed to the command line. If `--app` is specified the app on heroku will have that name.
 
 ##logs
