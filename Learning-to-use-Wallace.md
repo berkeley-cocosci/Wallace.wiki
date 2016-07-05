@@ -8,7 +8,7 @@
 * [Communicating with the server](https://github.com/suchow/Wallace/wiki/Communicating-with-the-server)
 * [Web API](https://github.com/berkeley-cocosci/Wallace/wiki/Web-API)
 
-##### Creating new experiments
+##### Experimental design
 * [Required experimental files](https://github.com/suchow/Wallace/wiki/Required-experimental-files)
 * config.txt
 * Wallace.js
@@ -19,6 +19,16 @@
 ##### Example walkthroughs
 * Bartlett1932 walkthrough
 
+### Intermediate
+
+#### Experimental design
+* Networks
+* Nodes
+* Infos
+* Transformations
+* Using properties 1 through 5
+* Processes
+
 ### Advanced
 
 ##### Experimental design
@@ -28,3 +38,4 @@
 ##### Running experiments
 * Compensating workers
 * Monitoring a live experiment
+* Recruiters
