@@ -9,37 +9,37 @@ Wallace is executed from the command line with the following commands:
 * [`wallace summary`](#summary)
 * [`wallace qualify`](#qualify)
 
-##verify
+###verify
 Verifies that a directory is a Wallace-compatible app.
 
-##debug
+###debug
 `--verbose`   
 Runs the experiment locally. If `--verbose` is included more detailed logs are printed to the command line.
 
-##sandbox   
+###sandbox   
 `--verbose`   
 `--app <name>`   
 Runs the experiment on MTurk's sandbox using Heroku as a server. If `--verbose` is included more detailed logs are printed to the command line. If `--app` is specified the app on heroku will have that name.
 
-##deploy
+###deploy
 `--verbose`   
 `--app <name>`   
 Runs the experiment live on MTurk using Heroku as a server. If `--verbose` is included more detailed logs are printed to the command line. If `--app` is specified the app on heroku will have that name.
 
-##logs
+###logs
 Opens the Wallace logs in Papertrail.
 
-##status
+###status
 Returns the status of an experiment.
 
-##export
+###export
 Saves a directory with the data and server logs from a deployed experiment.
 
-##summary
+###summary
 `--app <app-id>`   
 Prints a summary of the participant table to the command line. You must specify the app id.
 
-####qualify   
+###qualify   
 `--qualification <qualification_id>`   
 `--value <value>`   
 `--worker <worker_id>`   
