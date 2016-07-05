@@ -1,5 +1,3 @@
-*This page is part of the series "[Wallace basics](https://github.com/suchow/Wallace/wiki/Wallace-basics)".*
-
 When an experiment is running, the database and the experiment class (i.e. the instructions for what to do with the database) will be hosted on a server, the server is also known as the "back-end". However, participants will take part in experiments via an interactive web-site (the "front-end"). Accordingly for an experiment to proceed there must be a means of communication between the front and back ends. This is achieved with routes:
 
 ![](https://github.com/suchow/Wallace/blob/master/wiki/images/front_back_layout.jpg)
