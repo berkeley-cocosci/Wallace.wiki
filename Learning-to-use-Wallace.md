@@ -1,17 +1,17 @@
-While we think Wallace is easy to use, having been designed to be flexible enough to handle a wide range of experimental designs, it requires some effort to get up to speed. For newcomers to Wallace, we suggest you start by reading the following wiki pages:
+### Beginner
 
-### Key concepts in Wallace
+##### Key concepts in Wallace
 * [Classes](https://github.com/suchow/Wallace/wiki/Classes)
 * [The Experiment class](https://github.com/suchow/Wallace/wiki/The-Experiment-class)
 
-### Wallace as a web app
+##### Wallace as a web app
 * [Communicating with the server](https://github.com/suchow/Wallace/wiki/Communicating-with-the-server)
 * Web API
 
-### Creating new experiments
+##### Creating new experiments
 * [Required experimental files](https://github.com/suchow/Wallace/wiki/Required-experimental-files)
 * config.txt
 * Wallace.js
 
-### Example walkthroughs
+##### Example walkthroughs
 * Bartlett1932 walkthrough
