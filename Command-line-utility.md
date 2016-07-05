@@ -1,4 +1,4 @@
-Wallace is executed from the command line with the following commands:   
+Wallace is executed from the command line within the experiment directory with the following commands:   
 * [`wallace verify`](#logs)
 * [`wallace debug`](#debug)
 * [`wallace sandbox`](#sandbox)
