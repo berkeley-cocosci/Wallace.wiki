@@ -7,12 +7,14 @@
 * [`wallace logs`](#logs)
 * [`wallace status`](#status)
 * [`wallace export`](#export)
+* [`wallace summary`](#summary)
 
 ##verify
 Verifies that a directory is a Wallace-compatible app.
 
 ##debug
-Runs the experiment locally.
+`--verbose`
+Runs the experiment locally. If `--verbose` is included more detailed logs are printed to the command line.
 
 ##sandbox
 Runs the experiment on MTurk's sandbox using Heroku as a server.
@@ -28,3 +30,7 @@ Returns the status of an experiment.
 
 ##export
 Saves a directory with the data and server logs from a deployed experiment.
+
+##summary
+`--app <app-id>`   
+Prints a summary of the participant table to the command line. You must specify the app id.
