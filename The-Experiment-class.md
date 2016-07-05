@@ -1,4 +1,4 @@
-*This page is part of the series "[Wallace basics](https://github.com/suchow/Wallace/wiki/Wallace-basics)".*
+*This page is part of the series "[Learning to use Wallace](https://github.com/berkeley-cocosci/Wallace/wiki/Learning-to-use-Wallace)".*
 
 Experiments are run in Wallace by creating a custom subclass of the base Experiment class. The code for the Experiment class is in experiments.py. Unlike the [other classes](https://github.com/suchow/Wallace/wiki/Classes), each experiment involves only a single Experiment object and it is not stored as an entry in a corresponding table, rather Experiments are a set of instructions that tell the server what to do with the database when the server receives requests from outside.
 
