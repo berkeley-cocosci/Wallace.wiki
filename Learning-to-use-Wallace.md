@@ -15,3 +15,7 @@
 
 ##### Example walkthroughs
 * Bartlett1932 walkthrough
+
+### Intermediate
+
+### Advanced
