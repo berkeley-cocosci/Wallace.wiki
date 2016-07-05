@@ -14,7 +14,7 @@
 * Wallace.js
 
 ##### Running experiments
-* The Command Line Interface
+* [The command line utility](https://github.com/berkeley-cocosci/Wallace/wiki/Command-line-utility)
 
 ##### Example walkthroughs
 * Bartlett1932 walkthrough
