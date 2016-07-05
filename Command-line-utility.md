@@ -7,6 +7,7 @@ Wallace is executed from the command line with the following commands:
 * [`wallace status`](#status)
 * [`wallace export`](#export)
 * [`wallace summary`](#summary)
+* [`wallace qualify`](#qualify)
 
 ##verify
 Verifies that a directory is a Wallace-compatible app.
@@ -37,3 +38,9 @@ Saves a directory with the data and server logs from a deployed experiment.
 ##summary
 `--app <app-id>`   
 Prints a summary of the participant table to the command line. You must specify the app id.
+
+####qualify   
+`--qualification <qualification_id>`   
+`--value <value>`   
+`--worker <worker_id>`   
+Assigns the qualification with the specified `qualification_id` to the worker with the specified `worker_id` with the specified `value`. This is useful when compensating workers if something goes wrong with the experiment.
