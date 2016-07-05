@@ -13,6 +13,9 @@
 * config.txt
 * Wallace.js
 
+##### Running experiments
+* The Command Line Interface
+
 ##### Example walkthroughs
 * Bartlett1932 walkthrough
 
