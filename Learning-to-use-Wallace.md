@@ -13,9 +13,6 @@
 * config.txt
 * Wallace.js
 
-##### Running experiments
-* [The command line utility](https://github.com/berkeley-cocosci/Wallace/wiki/Command-line-utility)
-
 ##### Example walkthroughs
 * Bartlett1932 walkthrough
 
@@ -29,6 +26,10 @@
 * Using properties 1 through 5
 * Processes
 
+##### Running experiments
+* [The command line utility](https://github.com/berkeley-cocosci/Wallace/wiki/Command-line-utility)
+* Debugging
+
 ### Advanced
 
 ##### Experimental design
@@ -36,6 +37,7 @@
 * Sending requests from within Wallace
 
 ##### Running experiments
+* Writing automated tests
 * Compensating workers
 * Monitoring a live experiment
 * Recruiters
