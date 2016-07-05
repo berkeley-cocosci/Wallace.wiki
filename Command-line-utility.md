@@ -35,7 +35,7 @@ Opens the Wallace logs in Papertrail.
 Returns the status of an experiment.
 
 ###export
-Saves a directory with the data and server logs from a deployed experiment.
+Downloads the database and partial server logs to a zipped folder within the data directory of the experimental folder. Databases are stored in csv format.
 
 ###summary
 `--app <app-id>`   
