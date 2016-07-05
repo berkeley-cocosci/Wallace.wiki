@@ -6,7 +6,7 @@
 
 ##### Wallace as a web app
 * [Communicating with the server](https://github.com/suchow/Wallace/wiki/Communicating-with-the-server)
-* Web API
+* [Web API](https://github.com/berkeley-cocosci/Wallace/wiki/Web-API)
 
 ##### Creating new experiments
 * [Required experimental files](https://github.com/suchow/Wallace/wiki/Required-experimental-files)
