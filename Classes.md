@@ -238,6 +238,21 @@ The Participant object corresponds to a real world participant. Each person who 
 
 #### methods
 
+participant**.\_\_json\_\_**()   
+Return a json object with all the attributes of the participant.
+
+participant**.fail**()   
+Set participant.failed to True and participant.time_of_death to now. Instruct all not-failed nodes associated with the participant to fail.
+
+participant.**infos**([type, failed])   
+Return a list of infos produced by nodes associated with the participant. If specified, *type* filters by class. By default, failed infos are excluded, to include only failed nodes use *failed=True*, for all nodes use *failed="all"*. Note that failed filters the infos, not the nodes - infos from all nodes (whether failed or not) can be returned.
+
+participant.**nodes**([type, failed])   
+Return a list of nodes associated with the participant. If specified, *type* filters by class. By default failed nodes are excluded, to include only failed nodes use *failed=True*, for all nodes use *failed="all"*.
+
+participant.**questions**([type])   
+Return a list of questions associated with the participant. If specified, *type* filters by class.
+
 ### Question
 
 A Question is a way to store information associated with a Participant as opposed to a Node (Infos are made by Nodes, not Participants). Questions are generally useful for storing responses debriefing questions etc.
