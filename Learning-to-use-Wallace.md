@@ -25,6 +25,7 @@
 * Transformations
 * Using properties 1 through 5
 * Processes
+* Failing
 
 ##### Running experiments
 * [The command line utility](https://github.com/berkeley-cocosci/Wallace/wiki/Command-line-utility)
