@@ -199,6 +199,11 @@ A Transformation is a relationship between two Infos. It is similar to how a Vec
 + *info_in* - the info that was transformed.
 + *info_out* - the info produced by the transformation.
 
+#### Methods
+
+question**.fail**()   
+Set question.failed to True and question.time_of_death to now.
+
 ### Participant
 
 The Participant object corresponds to a real world participant. Each person who takes part will have a corresponding entry in the Participant table. Participants can be associated with Nodes and Questions.
