@@ -236,7 +236,7 @@ The Participant object corresponds to a real world participant. Each person who 
 + *all_questions* - all the questions associated with this participant.
 + *all_nodes* - all the Nodes associated with this participant.
 
-#### methods
+#### Methods
 
 participant**.\_\_json\_\_**()   
 Return a json object with all the attributes of the participant.
