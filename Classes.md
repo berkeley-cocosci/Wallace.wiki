@@ -94,6 +94,62 @@ Each Node represents a single point in a single network. A Node must be within a
 + *all_incoming_transmissions* - all Transmissions sent to this Node.
 + *transformations_here* - all transformations that took place at this Node.
 
+#### Methods
+
+node.**\_\_repr\_\_**()   
+Return a simple string representation of the node.
+
+node**.\_\_json\_\_**()   
+Return a json object with all the attributes of the node.
+
+node.**\_to_whom**()   
+Return the default value of *to_whom* for node.transmit(). Should not return None or a list containing None.
+
+node.**\_what**()   
+Return the default value of *what* for node.transmit(). Should not return None or a list containing None.
+
+node.**connect**(*whom*, [*direction*])   
+Return a list of newly created vector between the node and whom. *Whom* can be a specific node or a (nested) list of nodes. Nodes can only connect with nodes in the same network. In addition nodes cannot connect with themselves or with Sources. *Direction* specifies the direction of the connection it can be "to" (node -> whom), "from" (whom -> node) or both (node <-> whom). The defult is "to".
+
+node**.fail**()   
+Set node.failed to True and node.time_of_death to now. Instruct all not-failed vectors connected to this node, infos made by this node, transmissions to or from this node and transformations made by this node to fail.
+
+node.**is_connected**(*whom*, [*direction*])   
+Return a (list of) boolean(s) indicating whether the node has a connection to *whom*. *Whom* can be a single other node or a list of other nodes, if the former return a boolean, if the latter return a list of booleans. *Direction* specifies whether the required direction of the connection. The default value is "to", other values are "from", "both" and "either". Note that this method does not take a *failed* argument and it will only look along not failed vectors.
+
+node**.infos**([*type, failed*])   
+Return a list of infos created by the node. If specified, *type* filters by class. By default failed infos are excluded, to include only failed infos use *failed=True*, for all infos use *failed="all"*.
+
+node.**mutate**(*info_in*)   
+Mutate the *info_in* - create a new info of the same type with its contents determined by info_in.mutated_contents() and then create a Mutation (a subclass of Transformation) linking the two.
+
+node.**neighbors**([*type*, *direction*])   
+Return a list of other nodes with an immediate connection to this node. If specified, *type* filters neighboring nodes by class. *Direction* specifies the direction of the connection and can be "to", "from", "both" or "either"; the default value is "to". Note that a *failed* argument should not be passed to node.neighbors() and the function only returns not failed nodes connected by not failed vectors.
+
+node.**receive**([*what*])   
+Receive incoming transmissions. *What* specifies what to receive. It can be a specific transmission. If *what* is not specified all pending transmissions are received. Received transmissions have their status set to "received" and their receive_time set to now. A list of all the infos associated with the received transmissions is passed to node.update().
+
+node**.received_infos**([*type*])   
+Return a list of infos received by the node (i.e., transmitted to the node and received). If specified, *type* filters by class. Note that this method does not take a *failed* argument and it returns all received infos (whether failed or not) whose associcated transmissions are not failed.
+
+node.**replicate**(*info_in*)   
+Replicate the *info_in* - create a new info of the same type with the same contents and then create a Replication (a subclass of Transformation) linking the two.
+
+node**.transformations**([*type*, *failed*])   
+Return a list of transformations created by the node. If specified, *type* filters by class. By default failed transformations are excluded, to include only failed transformations use *failed=True*, for all transformations use *failed="all"*.
+
+node**.transmissions**([*direction*, *status, failed*])   
+Return a list of transmissions sent/received by the node. *Direction* can be "outgoing", "incoming" or "all (default is "outgoing"). *Status* can be "pending", "received", or "all" (default is "all"). By default failed transmissions are excluded, to include only failed transmissions use *failed=True*, for all transmissions use *failed="all"*.
+
+node.**transmit**([*what*, *whom*])   
+Return a (list of) newly created transmission(s) of *what* to *to_whom*. *What* specifies what to send, it can be an info created by the node, a list of infos created by the node, a class of info (in which case all infos of that class created by the node are sent), None (in which case the node._what() is called to determine what to send), or a (nested) list of any of the above. *To_whom* specifies which node(s) the transmission(s) should be sent to, it can be a Node, a list of Nodes, a class of Node (in which case all neighbors of that type will be sent to), None (in which case node.to_whom() is called to determine who to send to) or a (nested) list of any of the above. Nodes can only transmit infos they have made and can only transmit to nodes they are connected to.
+
+node.**update**(*infos*)   
+Process received infos, called by node.receive(). By default this method does nothing. It is intended to be overwritten to provide subclasses of node new behaviors that occur automatically when they receive transmissions.
+
+node**.vectors**([*direction*, *failed*])   
+Return a list of vectors connected to the node. Direction specfies whether to include vectors that originate from or arrive at the node. It defaults to "all", but can also be "incoming" or "outgoing". By default failed vectors are excluded, to include only failed vectors use *failed=True*, for all vectors use *failed="all"*.
+
 ### Vector
 
 A vector is a directional link between two nodes. Nodes connected by a vector can send Transmissions to each other, but because Vectors have a direction, two Vectors are needed for bi-directional Transmissions.
