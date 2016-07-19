@@ -236,6 +236,8 @@ The Participant object corresponds to a real world participant. Each person who 
 + *all_questions* - all the questions associated with this participant.
 + *all_nodes* - all the Nodes associated with this participant.
 
+#### methods
+
 ### Question
 
 A Question is a way to store information associated with a Participant as opposed to a Node (Infos are made by Nodes, not Participants). Questions are generally useful for storing responses debriefing questions etc.
