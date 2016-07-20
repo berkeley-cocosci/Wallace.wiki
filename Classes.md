@@ -174,6 +174,20 @@ A vector is a directional link between two nodes. Nodes connected by a vector ca
 + *network* - the network the vector is in.
 + *all_transmissions* - all Transmissions sent along the Vector.
 
+#### Methods
+
+vector.**\_\_repr\_\_**()   
+Return a simple string representation of the vector.
+
+vector**.\_\_json\_\_**()   
+Return a json object with all the attributes of the vector.
+
+vector**.fail**()   
+Set vector.failed to True and vector.time_of_death to now. Instruct all transmissions sent along this vector to fail.
+
+vector**.transmissions**([*status*])   
+Return a list of transmissions sent along the vector. *Status* can be "pending", "received", or "all" (default is "all").
+
 ### Info
 
 An Info is a piece of information created by a Node. It can be sent along Vectors as part of a Transmission.
