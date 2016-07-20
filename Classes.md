@@ -264,6 +264,20 @@ A transmission represents an instance of an Info being sent along a Vector. Tran
 + *network* - the network the transmission is in.
 + *info* - the info that was transmitted.
 
+#### Methods
+
+transmission.**\_\_repr\_\_**()   
+Return a simple string representation of the transmission.
+
+transmission.**\_\_json\_\_**()   
+Return a json object with all the attributes of the transmission.
+
+transmission.**fail**()   
+Set transmission.failed to True and transmission.time_of_death to now.
+
+transmission.**mark_received**()   
+Set transmission.status to "received" and transmission.receive_time to now.
+
 ### Transformation
 
 A Transformation is a relationship between two Infos. It is similar to how a Vector indicates a relationship between two Nodes, but whereas a Vector allows Nodes to Transmit to each other, Transformations don't allow Infos to do anything new. Instead they are a form of book-keeping allowing you to keep track of relationships between various Infos.
