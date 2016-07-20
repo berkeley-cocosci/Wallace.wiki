@@ -213,6 +213,26 @@ An Info is a piece of information created by a Node. It can be sent along Vector
 + *transformation_applied_to* - all Transformations of which this info is the info_in
 + *transformation_whence* - all Transformations of which this info is the info_out
 
+#### Methods
+
+info.**\_\_repr\_\_**()   
+Return a simple string representation of the info.
+
+info.**\_\_json\_\_**()   
+Return a json object with all the attributes of the info.
+
+info.**\_mutated_contents**()   
+Return a string that will be the contents of an info created via a mutation of this info.
+
+info**.fail**()   
+Set info.failed to True and info.time_of_death to now. Instruct all transmissions and transformations involving this info to fail.
+
+info**.transformations**([*relationship*])   
+Return a list of transformations involving this info. *Relationship* can be "parent" (in which case only transformations where the info is the *info_in* are returned), "child" (in which case only transformations where the info is the *info_out* are returned) or "all" (in which case any transformations where the info is the *info_out* or the *info_in* are returned). The default is "all"
+
+info**.transmissions**([*status*])   
+Return a list of transmissions of this info. *Status* can be "pending", "received", or "all" (default is "all").
+
 ### Transmission
 
 A transmission represents an instance of an Info being sent along a Vector. Transmissions are not necessarily received when they are sent (like an email) and must also be received by the Node they are sent to.
