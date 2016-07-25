@@ -141,7 +141,7 @@ Return a list of transformations created by the node. If specified, *type* filte
 node**.transmissions**([*direction*, *status, failed*])   
 Return a list of transmissions sent/received by the node. *Direction* can be "outgoing", "incoming" or "all (default is "outgoing"). *Status* can be "pending", "received", or "all" (default is "all"). By default failed transmissions are excluded, to include only failed transmissions use *failed=True*, for all transmissions use *failed="all"*.
 
-node.**transmit**([*what*, *whom*])   
+node.**transmit**([*what*, *to_whom*])   
 Return a (list of) newly created transmission(s) of *what* to *to_whom*. *What* specifies what to send, it can be an info created by the node, a list of infos created by the node, a class of info (in which case all infos of that class created by the node are sent), None (in which case the node._what() is called to determine what to send), or a (nested) list of any of the above. *To_whom* specifies which node(s) the transmission(s) should be sent to, it can be a Node, a list of Nodes, a class of Node (in which case all neighbors of that type will be sent to), None (in which case node.to_whom() is called to determine who to send to) or a (nested) list of any of the above. Nodes can only transmit infos they have made and can only transmit to nodes they are connected to.
 
 node.**update**(*infos*)   
