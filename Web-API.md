@@ -43,6 +43,9 @@ Returns a list of json descriptions of the node's neighbors as `nodes`. Neighbor
 **/node/\<node_id>/received_infos** [get]   
 Returns a list of json descriptions of the infos sent to the node as `infos`. Infos are identified by calling `node.received_infos()`. *info_type* can be passed as data and will be forwarded as an argument. Requesting node and the list of infos are also passed to experiment method `info_get_request(node, infos)`.
 
+**/node/\<int:node_id>/transformations** [get]   
+Returns a list of json descriptions of all the transformations of a node identified using `node.transformations()`. The node id must be specified in the url. You can also pass *transformation_type* as data and it will be forwarded to `node.transformations()` as the argument *type*.
+
 **/node/\<node_id>/transmissions** [get]   
 Returns a list of json descriptions of the transmissions sent to/from the node as `transmissions`. Transmissions are identified by calling `node.transmissions()`. *direction* and *status* can be passed as data and will be forwarded as arguments. Requesting node and the list of transmissions are also passed to experiment method `transmission_get_request(node, transmissions)`.
 
@@ -57,6 +60,7 @@ known_classes in your experiment code.
 You may also pass the values property1, property2, property3, property4
 and property5. If passed this will fill in the relevant values of the
 transmissions created with the values you specified.   
+The transmitting node and a list of created transmissions are sent to experiment method `transmission_post_request(node, transmissions)`. This route returns a list of json descriptions of the created transmissions as `transmissions`.
 For example, to transmit all infos of type Meme to the node with id 10:
 ```
 reqwest({
