@@ -22,6 +22,9 @@ Returns the value of the requested property as a json `<property>`.
 **/info/\<node_id>/\<info_id>** [get]   
 Returns a json description of the requested info as `info`. *node_id* must be specified to ensure the requesting node has access to the requested info. Calls experiment method `info_get_request(node, info).
 
+**/info/\<node_id>** [post]   
+Create an info with its origin set to the specified node. *contents* must be passed as data. *info_type* can be passed as data and will cause the info to be of the specified type. Also calls experiment method `info_post_request(node, info)`.
+
 **/launch** [post]   
 Initializes the experiment and opens recruitment. This route is automatically pinged by Wallace.
 
@@ -37,8 +40,35 @@ Returns a list of json descriptions of the infos created by the node as `infos`.
 **/node/\<node_id>/neighbors** [get]   
 Returns a list of json descriptions of the node's neighbors as `nodes`. Neighbors are identified by calling `node.neighbors()`. *node_type* and *connection* can be passed as data and will be forwarded as arguments. Requesting node and list of neighbors are also passed to experiment method `node_get_request(node, nodes)`.
 
-**/node/\<node_id>/infos** [get]   
+**/node/\<node_id>/received_infos** [get]   
 Returns a list of json descriptions of the infos sent to the node as `infos`. Infos are identified by calling `node.received_infos()`. *info_type* can be passed as data and will be forwarded as an argument. Requesting node and the list of infos are also passed to experiment method `info_get_request(node, infos)`.
+
+**/node/\<node_id>/transmissions** [get]   
+Returns a list of json descriptions of the transmissions sent to/from the node as `transmissions`. Transmissions are identified by calling `node.transmissions()`. *direction* and *status* can be passed as data and will be forwarded as arguments. Requesting node and the list of transmissions are also passed to experiment method `transmission_get_request(node, transmissions)`.
+
+**/node/\<node_id>/transmit** [post]   
+Transmit to another node by calling `node.transmit()`. The sender's node id must be specified in the url. As with node.transmit() the key parameters are what and to_whom and they should be passed as data. However, the values these accept are more limited than for the back end due to the necessity of serialization.   
+If what and to_whom are not specified they will default to None.
+Alternatively you can pass an int (e.g. '5') or a class name (e.g.
+'Info' or 'Agent'). Passing an int will get that info/node, passing
+a class name will pass the class. Note that if the class you are specifying
+is a custom class it will need to be added to the dictionary of
+known_classes in your experiment code.   
+You may also pass the values property1, property2, property3, property4
+and property5. If passed this will fill in the relevant values of the
+transmissions created with the values you specified.   
+```
+For example, to transmit all infos of type Meme to the node with id 10:
+reqwest({
+    url: "/node/" + my_node_id + "/transmit",
+    method: 'post',
+    type: 'json',
+    data: {
+        what: "Meme",
+        to_whom: 10,
+    },
+});
+```
 
 **/node/\<node_id>/vectors** [get]   
 Returns a list of json descriptions of vectors connected to the node as `vectors`. Vectors are identified by calling `node.vectors()`. *direction* and *failed* can be passed as data and will be forwarded as arguments. Requesting node and list of vectors are also passed to experiment method `vector_get_request(node, vectors)`. 
