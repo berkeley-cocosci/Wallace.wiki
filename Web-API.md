@@ -29,13 +29,16 @@ Initializes the experiment and opens recruitment. This route is automatically pi
 Returns a json description of the requested network as `network`.
 
 **/node/\<node_id>/connect/\<other_node_id>** [post]   
-Create vector(s) between the `node` and `other_node` by calling `node.connect(whom=other_node). Direction can be passed as data and will be forwarded as an argument. Calls experiment method `vector_post_request(node, vectors)`. Returns a list of json descriptions of the created vectors as `vectors`.
+Create vector(s) between the `node` and `other_node` by calling `node.connect(whom=other_node)`. Direction can be passed as data and will be forwarded as an argument. Calls experiment method `vector_post_request(node, vectors)`. Returns a list of json descriptions of the created vectors as `vectors`.
 
 **/node/\<node_id>/infos** [get]   
-Returns a list of json descriptions of the infos created bu the node as `infos`. Infos are identified by calling `node.infos()`. *info_type* can be passed as data and will be forwarded as an argument. Requesting node and the list of infos are also passed to experiment method `info_get_request(node, infos)`.
+Returns a list of json descriptions of the infos created by the node as `infos`. Infos are identified by calling `node.infos()`. *info_type* can be passed as data and will be forwarded as an argument. Requesting node and the list of infos are also passed to experiment method `info_get_request(node, infos)`.
 
 **/node/\<node_id>/neighbors** [get]   
 Returns a list of json descriptions of the node's neighbors as `nodes`. Neighbors are identified by calling `node.neighbors()`. *node_type* and *connection* can be passed as data and will be forwarded as arguments. Requesting node and list of neighbors are also passed to experiment method `node_get_request(node, nodes)`.
+
+**/node/\<node_id>/infos** [get]   
+Returns a list of json descriptions of the infos sent to the node as `infos`. Infos are identified by calling `node.received_infos()`. *info_type* can be passed as data and will be forwarded as an argument. Requesting node and the list of infos are also passed to experiment method `info_get_request(node, infos)`.
 
 **/node/\<node_id>/vectors** [get]   
 Returns a list of json descriptions of vectors connected to the node as `vectors`. Vectors are identified by calling `node.vectors()`. *direction* and *failed* can be passed as data and will be forwarded as arguments. Requesting node and list of vectors are also passed to experiment method `vector_get_request(node, vectors)`. 
