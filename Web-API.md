@@ -57,8 +57,8 @@ known_classes in your experiment code.
 You may also pass the values property1, property2, property3, property4
 and property5. If passed this will fill in the relevant values of the
 transmissions created with the values you specified.   
-```
 For example, to transmit all infos of type Meme to the node with id 10:
+```
 reqwest({
     url: "/node/" + my_node_id + "/transmit",
     method: 'post',
