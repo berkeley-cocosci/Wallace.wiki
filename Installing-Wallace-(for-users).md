@@ -45,4 +45,8 @@ Into that prompt type,
 ```
 debug
 ```
-This will cause the experiment to open in a new window in your browser. Once you have finished the experiment you can type `debug` again to play as the next participant too.
+This will cause the experiment to open in a new window in your browser. Alternatively type
+```
+debug --print-only
+```
+to get the URL of the experiment so that you can view the experiment on a different machine than the one you are serving it on. Once you have finished the experiment you can type `debug` again to play as the next participant too.
